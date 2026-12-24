@@ -1,0 +1,21 @@
+# Build output. build.cmd copies the finished files into dist/Data.
+build/
+*.dll
+*.pdb
+*.esm
+*.zip
+
+# tests/ReadItems
+bin/
+obj/
+
+# Editor / IntelliSense
+.vscode/
+.vs/
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc

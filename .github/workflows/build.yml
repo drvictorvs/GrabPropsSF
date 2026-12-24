@@ -1,0 +1,112 @@
+# Builds and tests the plugin on every push and pull request. On a push to main, when the version in
+# src/Version.h has no release yet, it also publishes the mod as a GitHub release (tag v<version>),
+# with the commits since the previous release as its notes. Run by hand (Actions > build > Run
+# workflow) on main, it replaces the zip of the version's existing release with a fresh build.
+name: build
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write  # creating the release and its tag
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    # Visual Studio 2026 (toolset v145). The C++ runtime is linked in, so players need no redistributable.
+    runs-on: windows-latest
+    steps:
+      - name: Check out the plugin
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0  # tags and history, for the release notes
+
+      - name: Read the version
+        id: version
+        shell: bash
+        run: |
+          version=$(sed -n 's/^#define GP_VERSION "\([^"]*\)".*/\1/p' src/Version.h)
+          if [ -z "$version" ]; then
+            echo "::error file=src/Version.h::no GP_VERSION found"
+            exit 1
+          fi
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "Version $version"
+
+      # Generates the item master, compiles the DLL, runs the simulated host and fills dist/Data.
+      - name: Build and test
+        shell: cmd
+        run: call build.cmd
+
+      - name: Verify the built files
+        shell: bash
+        run: |
+          python -m pip install --quiet pefile==2024.8.26
+          python tests/verify.py
+
+      - name: Package
+        id: package
+        shell: bash
+        working-directory: dist
+        run: |
+          for file in Data/GrabPropsItems.esm Data/SFSE/Plugins/GrabPropsSF.dll Data/SFSE/Plugins/GrabPropsSF.pdb \
+                      Data/SFSE/Plugins/GrabPropsSF.ini; do
+            if [ ! -f "$file" ]; then
+              echo "::error::$file is missing from the package"
+              exit 1
+            fi
+          done
+          name="GrabPropsSF-${{ steps.version.outputs.version }}.zip"
+          7z a -tzip "../$name" Data > /dev/null
+          7z l "../$name"
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+
+      - name: Upload the build
+        uses: actions/upload-artifact@v6
+        with:
+          name: GrabPropsSF-${{ steps.version.outputs.version }}
+          path: ${{ steps.package.outputs.name }}
+          if-no-files-found: error
+
+      - name: Publish the release
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.version.outputs.version }}
+          ZIP: ${{ steps.package.outputs.name }}
+        run: |
+          tag="v$VERSION"
+          if gh api "repos/$GITHUB_REPOSITORY/releases/tags/$tag" > /dev/null 2>&1; then
+            if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
+              gh release upload "$tag" "$ZIP" --clobber
+              echo "Replaced the zip of release $tag"
+            else
+              echo "Release $tag already exists: nothing to publish (bump the version in src/Version.h for a new one)"
+            fi
+            exit 0
+          fi
+          previous=$(git tag --list 'v*' --sort=-v:refname | grep -vx "$tag" | head -n 1 || true)
+          {
+            if [ -n "$previous" ]; then
+              echo "Changes since $previous:"
+              echo
+              git log --no-merges --format='- %s' "$previous..$GITHUB_SHA"
+              echo
+              echo "Full changelog: https://github.com/$GITHUB_REPOSITORY/compare/$previous...$tag"
+            else
+              echo "Changes:"
+              echo
+              git log --no-merges --format='- %s' -n 10 "$GITHUB_SHA"
+            fi
+            echo
+            echo "Install with a mod manager, or extract into Starfield's folder, and enable GrabPropsItems.esm. Requires SFSE and Address Library for SFSE Plugins; see the README. Keep the mod enabled on any save where you have taken these items."
+          } > notes.md
+          gh release create "$tag" "$ZIP" --target "$GITHUB_SHA" --title "Grab Props SF $VERSION" --notes-file notes.md

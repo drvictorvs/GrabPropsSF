@@ -1,0 +1,282 @@
+LocalID	BaseID	EditorID	Name	Mass	Mesh	Bounds	Materials	Flags	Keywords	Plugin
+800	002A0E3F	FilingStorageBoxBlack_Box01	Filing Box	1	setdressing\filingstoragebox\filingstoragebox02.nif	00402ebe006050be000038bb00e02b3e00c0503e00607a3e			001736FF,000065BC	
+801	000DF0C3	StepLadderSmall_Standing01	Stepladder	4	setdressing\interactivehavok\ih_stepladdersmall_standing01.nif	00007ebe00e0ccbe00408b3c0000793e00e0a23e00a0773f			0000EE31,000065BC	
+802	00253F97	StorageBinA_Open_01	Open Storage Bin	0.5	setdressing\container\storagebina_open_01.nif	293a6ebe0060a3be0ad7a3b3d705713e0060a33efd9f993e			001736FF,000065BC	
+803	00011C0C	DecorativeBox05	Decorative Box	0.5	setdressing\privatelivingquarters\decorativeboxes\decorativebox05.nif	b9ba43bd0f9342bd0000003946a5433df18c613d02a0753d			000065BC	
+804	00011DCC	DecorativeBox01	Decorative Box	0.5	setdressing\privatelivingquarters\decorativeboxes\decorativebox01.nif	6e99f1bd71d383bd0000000091a6f13d8fdc943d0100043e			000065BC	
+805	00012354	DecorativeBox02	Decorative Box	0.5	setdressing\privatelivingquarters\decorativeboxes\decorativebox02.nif	b91abebd7d604fbd0000c0b84625be3d833f6a3d2a60ec3d			000065BC	
+806	0002E26A	DecorativeBox03	Decorative Box	0.5	setdressing\privatelivingquarters\decorativeboxes\decorativebox03.nif	b986f1bd35cabdbd00000000678ff13d0494ce3dc3f1853d			000065BC	
+807	0002E26D	DecorativeBox04	Decorative Box	0.5	setdressing\privatelivingquarters\decorativeboxes\decorativebox04.nif	00605fbdff9f64bd0000000000605f3d0180723d00c0063e			000065BC	
+808	0004563F	Rake_01	Rake	1.5	setdressing\rake\rake_01.nif	00c046be008081bc70c019bd00e0463e00e03b3ddebdb53f			000065BC	
+809	000513B5	Sawhorse01	Sawhorse	5	setdressing\interactivehavok\ih_sawhorse01.nif	006026bf29a0a6be000024b80060263ff69fa63e0020473f			000065BC	
+80A	00068C4A	Papertray01	Paper Tray	0.3	setdressing\office\papertray\papertray01.nif	006020be00603dbe1801703a0080ba3d00c00c3e00a0873d			000065BC	
+80B	00068C4B	Papertray02	Paper Tray	0.3	setdressing\office\papertray\papertray02.nif	00a038be00205abe0000b03a0080d73d0020243e0000343e			000065BC	
+80C	00075B17	StorageBin_01	Storage Bin	0.8	setdressing\container\storagebin_01.nif	000050be0000d0bd000000000000503e0000d03d00e0f33d			001736FF,000065BC	
+80D	00075D18	StorageBin_02	Storage Bin	0.8	setdressing\container\storagebin_02.nif	000050be00800fbe000000000000503e00800f3e00e0f33d			001736FF,0005311B,000065BC	
+80E	00083271	PitStop_PoolCue01	Pool Cue	0.55	setdressing\pingpongtable\pitstop_poolcue01.nif	0080d6bc0080d6bc0000003a0080d63c0080d63c00e0bf3f			00083256,000065BC	
+80F	000893E1	PoolTable_Triangle01	Billiard Rack	0.2	setdressing\pingpongtable\pooltable_triangle01.nif	00205cbe000053be0000000000205c3e0000533e00a0543d			000065BC	
+810	000991AB	StepLadderLG_Standing01	Large Stepladder	6	setdressing\interactivehavok\ih_stepladderlg_standing01.nif	00a06ebe004029bf00808e3c0020843e00601e3f00800040			0000EE31,000065BC	
+811	000991AE	StepLadderLG_Folded01	Folded Large Stepladder	6	setdressing\interactivehavok\ih_stepladderlg_folded01.nif	00807bbe000013be00408f3c00807b3e0040d73d00800440			0000EE31,000065BC	
+812	000991B0	StepLadderSmall_Folded01	Folded Stepladder	4	setdressing\interactivehavok\ih_stepladdersmall_folded01.nif	00c07abe00a013be0080903c00207c3e0020df3d00e07b3f			0000EE31,000065BC	
+813	000B2EE7	Bucket_Metal01_Lid	Bucket Lid	0.15	architecture\city\akila\unique\buckets\ak_bucket_metal01_lid.nif	004002be004002be47e159b80040023e0040023ec4c49c3d			000065BC	
+814	000B2EE8	Bucket_Metal01	Metal Bucket	0.75	setdressing\interactivehavok\ih_bucket_metal01.nif	008016be5cf800be0000d0b90080163e0000fb3d00e09a3e			001736FF,00127DD3,000065BC	
+815	000B2EEC	Cup_Metal_02_havok	Metal Cup	0.2	setdressing\miscitems\ak_cup_metal_02.nif	000002be008090bd000020390000903d0080903d00e04c3e			000065BC	
+816	000B2EED	Cup_Metal_01_havok	Metal Cup	0.2	setdressing\miscitems\ak_cup_metal_01.nif	00c0dcbd00e088bd0000283a0020893d00e0883d0080053e			000065BC	
+817	000B39B7	Basket_Woven_Lid_02_havok	Woven Basket Lid	0.15	architecture\city\akila\unique\baskets\ak_basket_woven_lid_02_havok.nif	008063beffdf62bec401103a0080633eff7f623ef8df5e3d			000065BC	
+818	000B39B9	Basket_Woven_Lid_01_havok	Woven Basket Lid	0.15	architecture\city\akila\unique\baskets\ak_basket_woven_lid_01_havok.nif	002086beff7f8bbe2002303a0020863eff1f883ef6df603d			000065BC	
+819	000B39BB	Basket_Woven_Base_01_havok	Woven Basket	0.5	architecture\city\akila\unique\baskets\ak_basket_woven_base_01_havok.nif	000084be00a085bee8fd0fba0000843eff9f853efd3f5d3e			000065BC	
+81A	000B39BD	Basket_Woven_Base_02_havok	Woven Basket	0.5	architecture\city\akila\unique\baskets\ak_basket_woven_base_02_havok.nif	002055be036057be44f93fb90020553eff5f573eff3f003f			000065BC	
+81B	000B39C4	Basket_Woven_Base_03_havok	Woven Basket	0.5	architecture\city\akila\unique\baskets\ak_basket_woven_base_03_havok.nif	006077be012080be801e00380020773effff733efebf003f			000065BC	
+81C	000F2B67	FilingStorageBoxYellow_Box01	Yellow Filing Box	1	setdressing\filingstoragebox\filingstoragebox02.nif	00402ebe006050be000038bb00e02b3e00c0503e00607a3e	0200ae2b0f00ad2b0f00	02	001736FF,000065BC	
+81D	000F2B68	FilingStorageBoxYellow_Lid01	Yellow Filing Box Lid	0.2	setdressing\filingstoragebox\filingstorageboxlid01.nif	00e02bbe00804dbe0000203900202b3e00e04d3e0080ca3c	0200ae2b0f00ad2b0f00	02	001736FF,000065BC	
+81E	000FC8C4	AK_Jug_Plastic_01_Empty01	Empty Plastic Jug	0.25	architecture\city\akila\unique\beveragecontainers\ak_jug_plastic_01_empty01.nif	004046be004046be000050ba0040463e0040463e00000b3f	0100b4e70200	02	000065BC	
+81F	00108708	Hydroponics_Storagebin02ClosedEmpty	Hydroponics Bin	1.5	setdressing\hydroponics\storage\hydroponics_storagebin02closedempty.nif	008019be008007be0000a0b90080193e0080073e0020443e			00108711,000065BC	
+820	00108712	Hydroponics_Storagebin01ClosedEmpty	Hydroponics Bin	1.5	setdressing\hydroponics\storage\hydroponics_storagebin01closedempty.nif	00e0b4be004096be000034bb00e0b43e0040963e00809a3e			00108711,000065BC	
+821	00108735	Hydroponics_Storagebin01BottomEmpty	Hydroponics Bin	1.5	setdressing\hydroponics\storage\hydroponics_storagebin01bottomempty.nif	00e0b4be004096be000034bb00e0b43e0040963e0040e33d			00108711,000065BC	
+822	00108736	Hydroponics_Storagebin02BottomLid	Hydroponics Bin Lid	0.4	setdressing\hydroponics\storage\hydroponics_storagebin02bottomlid.nif	008013be00e001be0080833c0080133e00e0013e00e0d83d			00108711,000065BC	
+823	00108737	Hydroponics_Storagebin02BottomEmpty	Hydroponics Bin	1.5	setdressing\hydroponics\storage\hydroponics_storagebin02bottomempty.nif	008019be008007be0000a0b90080193e0080073e00a0d03d			00108711,000065BC	
+824	00108738	Hydroponics_Storagebin01BottomLid	Hydroponics Bin Lid	0.4	setdressing\hydroponics\storage\hydroponics_storagebin01bottomlid.nif	00a0b3be004095be0000993b00a0b33e0040953e00a0483e			00108711,000065BC	
+825	0010CE30	Kitchenware_Containers_Sm01	Small Food Container	0.15	setdressing\kitchenware_containers\kitchenware_containers_sm01.nif	00c080bd00a005be000040390040a73d0020053e00203c3e			001736FF,000065BC	
+826	0010CE31	Kitchenware_Containers_Med01	Food Container	0.3	setdressing\kitchenware_containers\kitchenware_containers_med01.nif	0020f0bd00c025be0000403900c0013e00c0253e00007d3e			001736FF,000065BC	
+827	0010CE32	Kitchenware_Containers_large01	Large Food Container	0.45	setdressing\kitchenware_containers\kitchenware_containers_large01.nif	00207dbe008025be0000783a00e0083e0000263e00a04c3e			001736FF,000065BC	
+828	001341B9	Caution_Cone02	Caution Cone	0.6	setdressing\caution\caution_cone02.nif	0040dabd0040dabd000000000040da3d0040da3d00e06f3f			000065BC	
+829	001341BA	Caution_Cone01	Caution Cone	0.6	setdressing\caution\caution_cone01.nif	00c050be00204ebe0000000000c0503e0080533e0000743f			000065BC	
+82A	00138F30	Bar_Bowl01	Serving Bowl	0.3	setdressing\baritems\bar_bowl01.nif	00e0ccbd0020cebd00003e3b00e0cc3d0020ce3d0060063e			002E05BC,000065BC	
+82B	0014781A	PaperTowel02	Paper Towels	0.15	setdressing\papertowel\papertowel02.nif	00c075bd00c075bd000024bb00c0753d00c0753d00e09a3e			000F3860,000065BC	
+82C	0014B8D3	FilingStorageBoxWhite_Box01	White Filing Box	1	setdressing\filingstoragebox\filingstoragebox02.nif	00402ebe006050be000038bb00e02b3e00c0503e00607a3e	020050b914004fb91400	02	001736FF,000065BC	
+82D	0014B8D4	FilingStorageBoxRed_Box01	Red Filing Box	1	setdressing\filingstoragebox\filingstoragebox02.nif	00802ebe008050be000040bb00002c3e0080503e00807a3e	020038b9140037b91400	02	001736FF,000065BC	
+82E	0014B8D5	FilingStorageBoxBrown_Box01	Brown Filing Box	1	setdressing\filingstoragebox\filingstoragebox02.nif	00802ebe008050be000040bb00002c3e0080503e00807a3e	020080b914007db91400	02	001736FF,000065BC	
+82F	0014B8D6	FilingStorageBoxBlue_Box01	Blue Filing Box	1	setdressing\filingstoragebox\filingstoragebox02.nif	00802ebe008050be000040bb00002c3e0080503e00807a3e	02003cb914003ab91400	02	001736FF,000065BC	
+830	0014B8DF	FilingStorageBox02_White01	White Filing Box	1	setdressing\filingstoragebox\filingstoragebox02.nif	00402ebe006050be000038bb00e02b3e00c0503e00607a3e	020050b914004fb91400	02	001736FF,000065BC	
+831	0014B8E0	FilingStorageBox02_Red01	Red Filing Box	1	setdressing\filingstoragebox\filingstoragebox02.nif	00802ebe008050be000040bb00002c3e0080503e00807a3e	020038b9140037b91400	02	001736FF,000065BC	
+832	0014B8E1	FilingStorageBox02_Brown01	Brown Filing Box	1	setdressing\filingstoragebox\filingstoragebox02.nif	00402ebe006050be000038bb00e02b3e00c0503e00607a3e	020080b914007db91400	02	001736FF,000065BC	
+833	0014B8E2	FilingStorageBox02_Blue01	Blue Filing Box	1	setdressing\filingstoragebox\filingstoragebox02.nif	00402ebe006050be000038bb00e02b3e00c0503e00607a3e	02003cb914003ab91400	02	001736FF,000065BC	
+834	0014B8E7	FilingStorageBoxWhite_Lid01	White Filing Box Lid	0.2	setdressing\filingstoragebox\filingstorageboxlid01.nif	00e02bbe00804dbe0000203900202b3e00e04d3e0080ca3c	020050b914004fb91400	02	001736FF,000065BC	
+835	0014B8E8	FilingStorageBoxRed_Lid01	Red Filing Box Lid	0.2	setdressing\filingstoragebox\filingstorageboxlid01.nif	00e02bbe00804dbe0000203900202b3e00e04d3e0080ca3c	020038b9140037b91400	02	001736FF,000065BC	
+836	0014B8E9	FilingStorageBoxBrown_Lid01	Brown Filing Box Lid	0.2	setdressing\filingstoragebox\filingstorageboxlid01.nif	00002cbe00804dbe0000000000002b3e00004e3e0000cc3c	020080b914007db91400	02	001736FF,000065BC	
+837	0014B8EA	FilingStorageBoxBlue_Lid01	Blue Filing Box Lid	0.2	setdressing\filingstoragebox\filingstorageboxlid01.nif	00002cbe00804dbe0000000000002b3e00004e3e0000cc3c	02003cb914003ab91400	02	001736FF,000065BC	
+838	0014C1BC	PaperTowel01B	Paper Towels	0.15	setdressing\papertowel\papertowel01b.nif	004089bd00a006be000038ba0060833d0000003e0040ce3d			000065BC	
+839	0014C1BD	PaperTowel01A	Paper Towels	0.15	setdressing\papertowel\papertowel01a.nif	000088bd00a006be000000000060833d0000003e00e0cc3d			000065BC	
+83A	001818F7	Resort_Beachball01	Beach Ball	0.2	setdressing\resort\beachball\resort_beachball01.nif	0060ddbe0060ddbe000080b80060dd3e0060dd3e00a05b3f			000065BC	
+83B	00192190	Traffic_ConeA02	Traffic Cone	1	setdressing\industrial\traffic_cones\traffic_conea02.nif	008034be00e0adbe0000e0b90080343e00c0ad3e0020bf3f			00103BB3,000065BC	
+83C	00192192	Traffic_ConeA03	Traffic Cone	1	setdressing\industrial\traffic_cones\traffic_conea03.nif	008034be00e0adbe0000e0b90080343e00c0ad3e0000b83f			00103BB3,000065BC	
+83D	001C1175	CardboardBox_Stacked01	Stack of Cardboard Boxes	1.25	setdressing\crates\cardboardboxes\cardboardbox_stacked01.nif	00004fbe00c028be0000c0b900004f3e00c0283e00201b3e			000EAD82,000065BC	
+83E	001C1176	CardboardBoxFlat03	Flattened Cardboard Box	0.25	setdressing\crates\cardboardboxes\cardboard03.nif	0040c8be004095be000080b80040c83e0040953e0080563c			000EAD82,000065BC	
+83F	001C1177	CardboardBoxFlat02	Flattened Cardboard Box	0.25	setdressing\crates\cardboardboxes\cardboard02.nif	00608cbe00a053be000080b80080913e00a0533e0080563c			000EAD82,000065BC	
+840	001C1178	CardboardBoxFlat01	Flattened Cardboard Box	0.25	setdressing\crates\cardboardboxes\cardboard01.nif	006042be00e013be000080b80060423e00e0133e0080563c			000EAD82,000065BC	
+841	001C117A	CardboardBox06	Cardboard Box	0.4	setdressing\crates\cardboardboxes\cardboardbox06.nif	0060cebe00a0dbbe00005abb0060ac3e0000c03e0020a63e			000EAD82,000065BC	
+842	001C117C	CardboardBox04	Cardboard Box	0.4	setdressing\crates\cardboardboxes\cardboardbox04.nif	0060babe0080a1be0000a0bb0000953e0020d03e0040003f			000EAD82,000065BC	
+843	001C117E	CardboardBox02	Cardboard Box	0.4	setdressing\crates\cardboardboxes\cardboardbox02.nif	0000a2be0020abbe000060bb0000a23e00c08b3e0060043f			000EAD82,000065BC	
+844	001C3D0B	UtilityCart03B_Bin03	Utility Bin	0.6	setdressing\utilitycarts\utilitycart03b_bin03.nif	0060c5be00c054be000000000060c53e0020ac3e00408e3e			001736FF,000065BC	
+845	001C3D0C	UtilityCart03B_Bin02	Utility Bin	0.6	setdressing\utilitycarts\utilitycart03b_bin02.nif	0060c5be00c054be000000000060c53e0020ac3e00a0243e			001736FF,000065BC	
+846	001C3D0D	UtilityCart03B_Bin01	Utility Bin	0.6	setdressing\utilitycarts\utilitycart03b_bin01.nif	0060c5be00c054be000000000060c53e0020ac3e0040ef3d			001736FF,000065BC	
+847	001DFC94	Broom_06	Broom	0.8	setdressing\brooms\broom_06.nif	00a0ebbd00c046bd0000f03a0060d43d00c0463d0020b43f			000065BC	
+848	001DFC95	Broom_01	Broom	0.8	setdressing\brooms\broom_01.nif	00202fbe0000b3bc0000883b00202f3e0080b23c0060ba3f			000065BC	
+849	001DFC96	Broom_02	Broom	0.8	setdressing\brooms\broom_02.nif	00202fbe0000b6bc0000883b00202f3e0080b23c0060ba3f			000065BC	
+84A	001DFC97	Broom_03	Broom	0.8	setdressing\interactivehavok\ih_broom_03.nif	000027be004009bd0000c0390000273e00c05f3d1e5cb33f			000065BC	
+84B	001DFC9D	Broom_04	Broom	0.8	setdressing\interactivehavok\ih_broom_04.nif	00406abe004009bd0000c03900406a3e00c05f3d1e5cb33f			000065BC	
+84C	001DFC9E	Broom_05	Broom	0.8	setdressing\interactivehavok\ih_broom_05.nif	00a032be00e068be0000883b00a0323ec89f003fb32e933f			000065BC	
+84D	001EA479	Traffic_ConeC01	Traffic Cone	1	setdressing\interactivehavok\ih_traffic_conec01.nif	00404dbe00e03ebf0000c0b900404d3e0060863f062cd03f			00103BB3,000065BC	
+84E	001EA47A	Traffic_ConeB02	Traffic Cone	1	setdressing\industrial\traffic_cones\traffic_coneb02.nif	00e0fbbd00e03bbe000080b90000fc3d00e03b3e00202f3f			00103BB3,000065BC	
+84F	001EA47B	Traffic_ConeB01	Traffic Cone	1	setdressing\industrial\traffic_cones\traffic_coneb01.nif	00c0fbbd00e03bbe000080b90020fc3d00e03b3e0020ad3f			00103BB3,000065BC	
+850	001EA47C	Traffic_ConeA01	Traffic Cone	1	setdressing\industrial\traffic_cones\traffic_conea01.nif	008034be00e0adbe0000e0b90080343e00c0ad3e0000b83f			00103BB3,000065BC	
+851	002521C3	GenericBin_01_Open01	Bin	0.5	setdressing\container\genericbin_01_open01.nif	0080b7bd0080b7bd0ad7a3a60080b73d0080b73d0020a13e	0500ccae0e00cdae0e00ceae0e00cfae0e00d0ae0e00		000065BC	
+852	002521C7	GenericBin_01	Bin	0.5	setdressing\container\genericbin_01.nif	00e0c0bd00e0c0bd0000000000e0c03d00e0c03d0080a73e	0b00841d1000c8ae0e00c7ae0e00801d1000c9ae0e00ccae0e00cdae0e00ceae0e00cfae0e00d0ae0e00c6ae0e00		00054473,000065BC	
+853	002521C8	GenericBin_01_Lid01	Bin Lid	0.2	setdressing\container\genericbin_01_lid01.nif	00401abe00401abe0000000000401a3e00401a3e00c0183d	0600841d1000c8ae0e00c7ae0e00801d1000c9ae0e00c6ae0e00		000065BC	
+854	002521CF	GenericBin_02_Open01	Bin	0.5	setdressing\container\genericbin_02_open01.nif	0080b7bd0080b7bd000040b90080b73d0080b73d00e0223e	0500ccae0e00cdae0e00ceae0e00cfae0e00d0ae0e00		000065BC	
+855	002521D0	GenericBin_02	Bin	0.5	setdressing\container\genericbin_02.nif	00e0c0bd03e0c0bd000040b900e0c03dfddfc03d00e0393e	0900841d1000c8ae0e00d0ae0e00801d1000cdae0e00ccae0e00ceae0e00cfae0e00c6ae0e00		00054473,000065BC	
+856	00253F96	StorageBinA_Open_03	Open Storage Bin	0.5	setdressing\container\storagebina_open_03.nif	00a06fbe0060a3bef62880b800a06f3e0060a33efdffff3e			001736FF,000065BC	
+857	00253F98	StorageBinA_Open_02	Open Storage Bin	0.5	setdressing\container\storagebina_open_02.nif	0040f6be00a0a0be0ad7a3b30040f63e00a0a03efd9f993e			001736FF,000065BC	
+858	00253F99	StorageBinA_Lid_02	Storage Bin Lid	0.2	setdressing\container\storagebina_lid_02.nif	0060fdbeff5fa6becccc4cb40060fd3e0160a63ecddf503d			001736FF,000065BC	
+859	00253F9A	StorageBinA_Open_04	Open Storage Bin	0.5	setdressing\container\storagebina_open_04.nif	0040f6be00a0a0be0ad7a3b30040f63e00a0a03efdffff3e			001736FF,000065BC	
+85A	00253F9B	StorageBinA_Lid_01	Storage Bin Lid	0.2	setdressing\container\storagebina_lid_01.nif	29ba78be0040a7beae4761b4d705783e0040a73ec8df503d			001736FF,000065BC	
+85B	00255611	SpacePouch_Pillow01	Pillow	0.4	setdressing\spacepouches\spacepouch_pillow01.nif	00e092be008022be0000d0b90020893e00601c3e00a0123f			000065BC	
+85C	002632B0	GenFootStool01b	Footstool	1.5	setdressing\generic\footstool\genfootstool01b.nif	00805cbe00a042be0000000000805c3e00a0423e00a0843f			000065BC	
+85D	002632B1	GenFootStool01	Footstool	1.5	setdressing\generic\footstool\genfootstool01.nif	00805cbe008023be0000000000805c3e0080233e00803f3e			000065BC	
+85E	0026AB66	TrayMetal01	Metal Tray	0.5	setdressing\traymetal01.nif	00804cbe00a07fbe0000000000804c3e00a07f3e00c04c3d			002F3D16,000065BC	
+85F	002A0D5B	TrashbinGeneric01	Trash Bin	1	setdressing\trashbingeneric\trashbingeneric01.nif	00a046be0080f1bd0000000000a0463e0080f13d0040d63e			001736FF,00089418,000065BC	
+860	002A0E3C	FilingStorageBoxBlack_Lid01	Filing Box Lid	0.2	setdressing\filingstoragebox\filingstorageboxlid01.nif	00e02bbe00804dbe0000203900202b3e00e04d3e0080ca3c			001736FF,000065BC	
+861	002AC23B	UtilityCart02_Bin03	Utility Bin	0.6	setdressing\utilitycarts\utilitycart02_bin03.nif	00e0cbbe000069be0000f0b900e0cb3e00c0b13e00e0b83d			001736FF,000065BC	
+862	002AC23D	UtilityCart02_Bin02	Utility Bin	0.6	setdressing\utilitycarts\utilitycart02_bin02.nif	00e0cbbe000069be0000e0b900e0cb3e00c0b13e00800a3e			001736FF,000065BC	
+863	002AC240	UtilityCart02_Bin01	Utility Bin	0.6	setdressing\utilitycarts\utilitycart02_bin01.nif	00e0cbbe000069be0000f0b900e0cb3e00c0b13e0040363e			001736FF,000065BC	
+864	002AC955	WetFloor_PopUp01	Wet Floor Sign	0.7	setdressing\wetfloorsigns\wetfloor_popup01.nif	004071be00008abe000000000040713e0040133e00600f3f	01006bb81400	02	001736FF,000065BC	
+865	002AC956	WetFloor_Cone01	Wet Floor Sign	0.7	setdressing\wetfloorsigns\wetfloor_cone01.nif	00c048be008048be0000000000c0483e0080483e0060653f			000065BC	
+866	002AC957	WetFloor_Stand01	Wet Floor Sign	0.7	setdressing\interactivehavok\ih_wetfloor_stand01.nif	00c044be00801dbe0000e03900c0443e00801d3e0080433f			002D62A1,000065BC	
+867	002B183D	ThrowPillow02	Throw Pillow	0.35	setdressing\privatelivingquarters\pillows\throwpillow02.nif	fdbf8ebe006043be00009abc03c08e3e00c02d3e00a00a3e			001736FF,000A9B81,000065BC	
+868	002B183E	ThrowPillow01	Throw Pillow	0.35	setdressing\privatelivingquarters\pillows\throwpillow01.nif	000050be00c032be00808bbc00003d3e00c0323e0080043e			001736FF,000A9B81,00019915,000065BC	
+869	002B18C3	LaundryBasket01	Laundry Basket	0.65	setdressing\laundry\laundrybasket\laundrybasket01.nif	00c0a0be00a044be0000000000c0a03e00a0443e00e0693e			001736FF,0008941C,000065BC	
+86A	002E1476	CardboardBox01_Lid01	Cardboard Lid	0.1	setdressing\crates\cardboardboxes\cardboardbox01_lid01.nif	00c06bbe00e091be0000b0ba00c06b3e00e0913e0020a83d			000EAD82,000065BC	
+86B	002E1477	CardboardBox01_Open01	Cardboard Box	0.4	setdressing\crates\cardboardboxes\cardboardbox01_open01.nif	008066be00408abe0000b1bb0000673e00408a3e0040a63e			000EAD82,000065BC	
+86C	002F9E42	Bucket_Closed01	Bucket	0.5	setdressing\interactivehavok\ih_bucket_closed01.nif	265035be00803cbe0000b43adaaf343e00a01c3e0040b83e			00021C7F,001736FF,000065BC	
+86D	002FB1F6	Gym_Ball01	Exercise Ball	0.9	setdressing\paradiso\gym_ball01.nif	0020aebe0020aebe000000000020ae3e0020ae3e00202e3f			002FB1FB,000065BC	
+86E	002FC377	Gym_Ball02	Exercise Ball	0.9	setdressing\paradiso\gym_ball02.nif	0020ecbe0020ecbe000000000020ec3e0020ec3e00208b3e			002FC37A,002FB1FB,000065BC	
+86F	0030068F	PaperTowel03white	Paper Towels	0.15	setdressing\papertowel\papertowel02.nif	00c075bd00c075bd000024bb00c0753d00c0753d00e09a3e	01005f380f00	02	000F3860,000065BC	
+870	00302839	Bucket_Square_Open02	Bucket	0.5	setdressing\interactivehavok\ih_bucket_square_open02.nif	a459d1bda480c9bd000020b95ca6ce3d0000b93d00c0583e			00021C7F,001736FF,000065BC	
+871	00315E4C	Bucket_Closed02	Bucket	0.5	setdressing\interactivehavok\ih_bucket_closed02.nif	785e07be8c5d0bbe0000883a8821083e00e0ea3d00408a3e			00021C7F,001736FF,000065BC	
+872	00324209	Bucket_Lid01	Bucket Lid	0.15	setdressing\buckets\bucket_lid01.nif	00801fbe00a01ebe0000000000801f3e00a01e3e0020123d			000065BC	
+873	0033DD91	Bucket_Lid02	Bucket Lid	0.15	setdressing\buckets\bucket_lid02.nif	0040efbd00e0edbd000000000040ef3d00e0ed3d0040db3c			000065BC	
+874	0033DD93	Bucket_Open01	Bucket	0.5	setdressing\interactivehavok\ih_bucket_open01.nif	000035be00803cbe0000b43a0000353e00a01c3e00c0a43e			00021C7F,001736FF,00348099,000065BC	
+875	0039C9D9	Bucket_Open02	Bucket	0.5	setdressing\interactivehavok\ih_bucket_open02.nif	00c007be00600dbe0000883a00c0073e00e0ea3d0000773e			00021C7F,001736FF,000065BC	
+876	003B6547	Bucket_Square_Closed01	Bucket	0.5	setdressing\interactivehavok\ih_bucket_square_closed01.nif	00a00abe664006be000040b900a00a3e00e0f93d00c09a3e			00021C7F,001736FF,000065BC	
+877	003B6561	Bucket_Square_Closed02	Bucket	0.5	setdressing\interactivehavok\ih_bucket_square_closed02.nif	0000d0bda480c9bd000020b90000d03d0060bb3d0000683e			00021C7F,001736FF,000065BC	
+878	003B65A1	Bucket_Square_Lid01	Bucket Lid	0.15	setdressing\buckets\bucket_square_lid01.nif	00c0fcbd00e0f9bd000018ba00c0fc3d00e0f93d0000c43c			000065BC	
+879	003B65EE	Bucket_Square_Lid02	Bucket Lid	0.15	setdressing\buckets\bucket_square_lid02.nif	0080bdbd0040bbbd0000f0b90080bd3d0040bb3d0000933c			000065BC	
+87A	003B65EF	Bucket_Square_Open01	Bucket	0.5	setdressing\interactivehavok\ih_bucket_square_open01.nif	0ac70abe664006be000040b9f6780a3e00a0f63d0080903e			00021C7F,001736FF,000065BC	
+87B	003B668B	BucketGeneric01	Bucket	0.5	setdressing\interactivehavok\ih_bucketgeneric01.nif	00e018be008010be0000000000e0183ecb8e153e0060903e			00021C7F,001736FF,000065BC	
+87C	003E4984	Generic_BeerCrate_01	Beer Crate	1	items\fooddrink_singleitems\generic_bottles_alcohol\generic_beercrate_01.nif	335f35be8f798abe00a02abecda0333e7186923ef25e333e			001A33D0,000065BC	
+87D	003E4985	Generic_BeerCrate_03	Beer Crate	1	items\fooddrink_singleitems\generic_bottles_alcohol\generic_beercrate_03.nif	335f35be8f798abe00a02abecda0333e7186923e2433393e			001A33D0,000065BC	
+87E	003E4986	Generic_BeerCrate_02	Beer Crate	1	items\fooddrink_singleitems\generic_bottles_alcohol\generic_beercrate_02.nif	cf8435be757d8abed8752abe2ddb333eaf8a923ec4de363e			001A33D0,000065BC	
+87F	000055F4	Neon_AuroraCargoContainer01	Aurora Cargo Container	8	setdressing\neon_auroracargocontainer01\neon_auroracargocontainer01.nif	0020a7be00e0a7be000008ba0040a73e0040a73e00a0423f			000065BC	
+880	0000E7A0	Trashbin_Wall01_Bagfloor01	Empty Trash Bag	0.1	setdressing\trashbins\trashbinwall\trashbin_wall01_bagfloor01.nif	00a058be0080c3be0000d4ba0060613e0080c33e0080823d			000411C5,000065BC	
+881	00011C0E	PortableLightFixture01	Portable Light Fixture	0.5	setdressing\portablelightfixture01\portablelightfixture01.nif	00801abe00e0a5bd0000c0b800801a3e00e0a53d00a0673e			000065BC	
+882	000163AF	AK_Skeleton_Alien_Skull_Elongated	Elongated Alien Skull	1.5	setdressing\akila\ak_skulls\ak_skull_elongated.nif	277645be0ac7afbe408808bc2a76453e86dabc3e6a7da43e			000065BC	
+883	000163BE	AK_Skeleton_Alien_Skull_Cyclops	Alien Skull	1.5	setdressing\akila\ak_skulls\ak_skull_cyclops.nif	f46277bece49cabe402a20bcf962773e5d91b13e5d95bc3e			000065BC	
+884	000163C1	AK_Skeleton_Alien_Skull_Frilled	Frilled Alien Skull	1.5	setdressing\akila\ak_skulls\ak_skull_frill.nif	a6d540beb438a7be005248bcad8e413e1b27903e9b6e183f			000065BC	
+885	00075B13	BioHazardCanister_02	Biohazard Canister	1	setdressing\container\biohazardcanister_02.nif	29c04cbe00800ebe0000c0b600c04c3e00800e3e40cfcc3e	01008f4c0f00	02	000065BC	
+886	00075B18	BioHazardBucket_01	Biohazard Bucket	0.5	setdressing\container\biohazardbucket_01.nif	00a01bbe00a01bbe0000000000a01b3e00a01b3e0020e13e	01008f4c0f00	02	000065BC	
+887	00075D1F	BioHazardCanister_03	Biohazard Canister	1	setdressing\container\biohazardcanister_03.nif	fd8c61be00a0c4bd000000000180613e00a0c43d0080ee3e			001736FF,000065BC	
+888	00076507	BioHazardBucket_02	Biohazard Bucket	0.5	setdressing\container\biohazardbucket_02.nif	00e0fbbd00e0fbbd0000000000e0fb3d00e0fb3d0040943e	01008f4c0f00	02	000065BC	
+889	00076EA3	BioHazardBox01_open01	Open Biohazard Box	2	setdressing\container\biohazardbox01_open01.nif	0020c7be00a096be000000000020c73e00a0963e00a01b3f	01008b4c0f00	02	000065BC	
+88A	00076EA8	BioHazardBox01_lid01	Biohazard Box Lid	0.5	setdressing\container\biohazardbox01_lid01.nif	0000afbe00809dbe000000000000af3e00809d3e00e0863d	01008b4c0f00	02	000065BC	
+88B	000770CE	OctopedeHead	Octopede Head	2	setdressing\creatureparts\head.nif	a93095bec2e1a5be00fc953a572f953e3e9e913efc95823e			000065BC	
+88C	000770CF	OctopedeArm	Octopede Arm	3	setdressing\creatureparts\arm.nif	4c0d6cbeee6324bfc8fb0dbdb4f2633e12dc363f87a08d3e			000065BC	
+88D	000770D0	OctopedeClaw	Octopede Claw	2	setdressing\creatureparts\claw.nif	903d57be3c27fbbe000352bb70c2213ec4d8fe3ef48f303e			000065BC	
+88E	000770D1	OctopedeMandible	Octopede Mandible	1	setdressing\creatureparts\mandible.nif	3c8f83bd90ca1ebe008ea9bac4b0923d70354b3ec859f83d			000065BC	
+88F	000770D2	OctopedeGuts	Octopede Guts	2	setdressing\creatureparts\guts.nif	5e5115bec88ceabe005752bca24e2c3e3833eb3e90da7e3e			000065BC	
+890	000770D3	OctopedeUpperLeg	Octopede Upper Leg	3	setdressing\creatureparts\upperleg.nif	50889abd7a34cabe0010cbbbd87b203e864bf23e80a7583e			000065BC	
+891	00087BFB	MS_Skeleton_Human_Arm02	Human Arm Bones	0.4	setdressing\humanbones\arm02.nif	e82b99bcd7e340bdb82734bc222efd3e29cca53d92886c3d			000065BC	
+892	00092CB7	BarCocktailStation_IceCubes01	Ice Cubes	0.05	setdressing\bar_cocktailstation\barcocktailstation_icecubes01.nif	00408fbc00408fbc0000000000408f3c00408f3c00600f3d			000065BC	
+893	000952F6	BarCocktailStation_JuiceMix01	Juice Mix Bottle	0.5	setdressing\bar_cocktailstation\barcocktailstation_juicemix01.nif	00c0f5bc00c0f5bc0000000000c0f53c00c0f53c00a0773e			000952F4,000065BC	
+894	000991A6	Microwave01	Microwave	6	setdressing\interactivehavok\ih_microwave01.nif	00807fbe2fcd72be0000000000e07e3e00207e3e0060af3e			00071D84,000065BC	
+895	000991A9	PortableStovetop01	Portable Stovetop	6	setdressing\interactivehavok\ih_portablestovetop01.nif	24ede7be00e08fbe0000d03a7309f83e0060913e0080073f			000065BC	
+896	000B39B4	GenFuelTank01_havok	Fuel Tank	5	architecture\city\akila\unique\construction\ak_fuel_tank_01_havok.nif	00c04cbe00c04cbe0000303a00c04c3e00c04c3e0020163f			000065BC	
+897	0010876B	UVIrradiator01_Bulb02	UV Lamp Tube	0.3	setdressing\uvirradiator\uvirradiator01_bulb02.nif	008024bf0000febc0000c0b90080243f0000fe3c0020803d			000065BC	
+898	0010876C	UVIrradiator01_Bulb01	UV Lamp Tube	0.3	setdressing\uvirradiator\uvirradiator01_bulb01.nif	00802cbf008042bd000010ba0040243f0080423d0040c43d			000065BC	
+899	00112E1B	Napkin02	Napkin	0.05	setdressing\sirenofthestars\napkin02.nif	006004be0000fcbc000000000060043e0000fc3c0060ee3d			000065BC	
+89A	00117D58	AK_Fuel_Tank_01_havok	Fuel Tank	5	architecture\city\akila\unique\construction\ak_fuel_tank_01_havok.nif	00c04cbe00c04cbe0000303a00c04c3e00c04c3e0020163f			000065BC	
+89B	00129F59	Terrormorph_Part_Head01	Terrormorph Head	5	setdressing\terrormorphdissected\terrormorph_part_head01.nif	0060debe00a0babe0080e6bc0020bc3e0060ba3e00201c3f			000065BC	
+89C	00129F5A	Terrormorph_Part_Footclaw01	Terrormorph Claw	0.5	setdressing\terrormorphdissected\terrormorph_part_footclaw01.nif	00e0b2bd00c0cabd0000000000e0b23d00c0ca3d00c0803d			000065BC	
+89D	00129F5B	Terrormorph_Part_Foot02	Terrormorph Foot	2	setdressing\terrormorphdissected\terrormorph_part_foot02.nif	00c0e9bd000087be000095bc0020ad3d00606a3e0020b63e			000065BC	
+89E	00129F5C	Terrormorph_Part_Foot01	Terrormorph Foot	2	setdressing\terrormorphdissected\terrormorph_part_foot01.nif	0000afbe0000d3be0000dbbc0000af3e00e0d83e0040a93e			000065BC	
+89F	00129F5D	Terrormorph_Part_Egg01	Terrormorph Egg	1	setdressing\terrormorphdissected\terrormorph_part_egg01.nif	0080e7bd0080e3bd000008bc0080e73d0080e33d00005b3e			000065BC	
+8A0	00129F5F	Terrormorph_Part_Body01	Terrormorph Body Part	6	setdressing\terrormorphdissected\terrormorph_part_body01.nif	0060acbe00002bbf0000000000c0b53e0000213f0040113f			000065BC	
+8A1	00129F60	Terrormorph_Part_Arm02	Terrormorph Arm	3	setdressing\terrormorphdissected\terrormorph_part_arm02.nif	004031bf00e05fbf00009cba0020ca3e00401a3f0080cb3e			000065BC	
+8A2	00129F61	Terrormorph_Part_Arm01	Terrormorph Arm	3	setdressing\terrormorphdissected\terrormorph_part_arm01.nif	000009be00200dbf000052bb00c03a3e00c0f33e00c0803e			000065BC	
+8A3	0012E1AB	Exotic_MS_LightAnalyzer	Light Analyzer	1.5	setdressing\exotic_clutter\exotic_ms_lightanalyzer.nif	00a099be008028be0000000001206f3e0080283e0000c93e			000065BC	
+8A4	0013335B	WasteOrganicBarrelDrum_Open02	Open Organic Waste Barrel	10	setdressing\neon\wasteorganicbarreldrum_open02.nif	00e0b1be00e0b0be0000000000e0b13e00e0b03e0000803f			000065BC	
+8A5	0013335C	WasteOrganicBarrelDrum_Lid01	Organic Waste Barrel Lid	1.5	setdressing\neon\wasteorganicbarreldrum_lid01.nif	0000a8be0020a7be000000000000a83e0020a73e0000e43c			000065BC	
+8A6	0014C1BB	PaperTowel_Holder01	Paper Towel Holder	0.5	setdressing\papertowel\papertowel_holder01.nif	00000cbe00a08cbd0000000000000c3e00a08c3d0020273e			000065BC	
+8A7	00153007	Ak_FieldDesk_Bin04	Field Desk Bin	1	setdressing\akila\ak_fielddesk01\ak_fielddesk_bin04.nif	00a024be014066be9803903900a0243eff3f663efebf823e			000065BC	
+8A8	00153008	Ak_FieldDesk_Bin03	Field Desk Bin	1	setdressing\akila\ak_fielddesk01\ak_fielddesk_bin03.nif	00a08bbe014066bee500b43a00a08b3eff3f663efe3f833e			000065BC	
+8A9	00153009	Ak_FieldDesk_Bin02	Field Desk Bin	1	setdressing\akila\ak_fielddesk01\ak_fielddesk_bin02.nif	00e026bef6ff64beca01003a00e0263e0900653efb5fef3d			000065BC	
+8AA	0015300A	Ak_FieldDesk_Bin01	Field Desk Bin	1	setdressing\akila\ak_fielddesk01\ak_fielddesk_bin01.nif	00e08abe000065be35fe5fba00e08a3effff643efbbfec3d			000065BC	
+8AB	0015BF32	Food_PH_Watermelon_Lg	Packaged Watermelon	1	items\fooddrink_singleitems\all_packaged_consumables\packagedfood_watermelon.nif	00c069be01c013beb1fb3fb900c0693eff9f0c3efedf643e			000065BC	
+8AC	0015BF33	Food_PH_Carrot_Sm	Packaged Carrots	1	items\fooddrink_singleitems\all_packaged_consumables\packagedfood_carrot.nif	00c069befebf13be320240b900c0693eff9f0c3e00e0643e			000065BC	
+8AD	0015BF34	Food_PH_Celery_Sm	Packaged Celery	1	items\fooddrink_singleitems\all_packaged_consumables\packagedfood_celery.nif	00c069befebf13be320240b900c0693eff9f0c3e00e0643e			000065BC	
+8AE	0015BF35	Food_PH_Grapes_Sm	Packaged Grapes	1	items\fooddrink_singleitems\all_packaged_consumables\packagedfood_grapes.nif	00c069be01c013beb1fb3fb900c0693eff9f0c3efedf643e			000065BC	
+8AF	0015BF36	Food_PH_Lettuce_Sm	Packaged Lettuce	1	items\fooddrink_singleitems\all_packaged_consumables\packagedfood_lettuce.nif	00c069be01c013beb1fb3fb900c0693eff9f0c3efedf643e			000065BC	
+8B0	0015BF37	Food_PH_Onion_Sm	Packaged Onions	1	items\fooddrink_singleitems\all_packaged_consumables\packagedfood_onions.nif	d7bf69be01c013beb1fb3fb929c0693eff9f0c3efedf643e			000065BC	
+8B1	0015BF39	Food_PH_Orange_Sm	Packaged Oranges	1	items\fooddrink_singleitems\all_packaged_consumables\packagedfood_orange.nif	14c069be01c013beb1fb3fb9ecbf693eff9f0c3efedf643e			000065BC	
+8B2	0015BF3A	Food_PH_Peach_Sm	Packaged Peaches	1	items\fooddrink_singleitems\all_packaged_consumables\packagedfood_peach.nif	14c069be01c013beb1fb3fb9ecbf693eff9f0c3efedf643e			000065BC	
+8B3	0015BF3B	Food_PH_Pear_Sm	Packaged Pears	1	items\fooddrink_singleitems\all_packaged_consumables\packagedfood_pear.nif	fbbf69be01c013beb1fb3fb905c0693eff9f0c3efedf643e			000065BC	
+8B4	0015BF3D	Food_PH_Plum_Sm	Packaged Plums	1	items\fooddrink_singleitems\all_packaged_consumables\packagedfood_plum.nif	e6bf69be01c013beb1fb3fb91ac0693eff9f0c3efedf643e			000065BC	
+8B5	0015BF50	Food_PH_Potato	Packaged Potatoes	1	items\fooddrink_singleitems\all_packaged_consumables\packagedfood_potato.nif	05c069be01c013beb1fb3fb9fbbf693eff9f0c3efedf643e			000065BC	
+8B6	0015BF5B	Food_PH_Tomato_Sm	Packaged Tomatoes	1	items\fooddrink_singleitems\all_packaged_consumables\packagedfood_tomato.nif	14c069be01c013beb1fb3fb9ecbf693eff9f0c3efedf643e			000065BC	
+8B7	0019AE51	MedicalGenCart02_Tray_Havok	Medical Cart Tray	0.4	setdressing\medical\medicalgencart02\medicalgencart02_tray_havok.nif	00805bbe000078be0000000000805b3e0000783e0000cc3c			000065BC	
+8B8	0019AE53	MedicalGenCart02_Bin01_Havok	Medical Cart Bin	0.8	setdressing\medical\medicalgencart02\medicalgencart02_bin01_havok.nif	00805bbe00007cbe0000000000805b3e00007c3e0080193e			000065BC	
+8B9	0019AE55	MedicalGenCart02_Bin02_Havok	Medical Cart Bin	0.8	setdressing\medical\medicalgencart02\medicalgencart02_bin02_havok.nif	00805bbe00007cbe0000000000805b3e00007c3e0080993e			000065BC	
+8BA	001A5033	MS_Skeleton_Human_Arm01	Human Arm Bones	0.4	setdressing\humanbones\arm01.nif	6c318dbe20d884bc505126bc48c5f63c555fbd3e0136a23d			000065BC	
+8BB	001B3D1B	MS_Skeleton_Human_FullLeg	Human Leg Bones	0.8	setdressing\humanbones\fullleg.nif	ce2cfabe40e0f8bc705da6bc08eb913c6e7de93e7ec1be3d			000065BC	
+8BC	001C0DE4	AK_Skeleton_Alien_BoneA05	Alien Bone	1	architecture\city\akila\unique\skeleton\ak_skeleton_alien_bonea05.nif	004086bd00a07fbd006063bd00c0833d00a07f3d0060633d			000065BC	
+8BD	001C0DE5	AK_Skeleton_Alien_BoneA06	Alien Bone	1	architecture\city\akila\unique\skeleton\ak_skeleton_alien_bonea06.nif	00e054bd004024bd00c00ebdaf97503d0040243d00c00e3d			000065BC	
+8BE	001C0DE6	AK_Skeleton_Alien_BoneA07	Alien Bone	1	architecture\city\akila\unique\skeleton\ak_skeleton_alien_bonea07.nif	00c086bd00c0f5bc0080f7bc00c0863d00c0f53c0080f73c			000065BC	
+8BF	001C0DE7	AK_Skeleton_Alien_BoneB01	Alien Bone	1	architecture\city\akila\unique\skeleton\ak_skeleton_alien_boneb01.nif	ffffcdbe0860c3bd048031bdffffcd3e0860c33d0480313d			000065BC	
+8C0	001C0DE8	AK_Skeleton_Alien_BoneB02	Alien Bone	1	architecture\city\akila\unique\skeleton\ak_skeleton_alien_boneb02.nif	9af9f7bec108d9bdf54d2cbd66c6fc3e3f37db3d0b722c3d			000065BC	
+8C1	001C0DE9	AK_Skeleton_Alien_BoneB03	Alien Bone	1	architecture\city\akila\unique\skeleton\ak_skeleton_alien_boneb03.nif	000029bff8ff16be00a085bd0000293ff8ff163e00a0853d			000065BC	
+8C2	001C0DEA	AK_Skeleton_Alien_BoneA01	Alien Bone	1	architecture\city\akila\unique\skeleton\ak_skeleton_alien_bonea01.nif	0040adbd0000d0bd00e0c1bd0040ad3d0000d03d00c0313e			000065BC	
+8C3	001C0DEB	AK_Skeleton_Alien_BoneA02	Alien Bone	1	architecture\city\akila\unique\skeleton\ak_skeleton_alien_bonea02.nif	9939b9bd000037be0020d1bd0000b83d0000373e00c0a03e			000065BC	
+8C4	001C0DEC	AK_Skeleton_Alien_BoneA03	Alien Bone	1	architecture\city\akila\unique\skeleton\ak_skeleton_alien_bonea03.nif	0000adbd002032be004000bebd42b53d0020323e0000a93d			000065BC	
+8C5	001C0DED	AK_Skeleton_Alien_BoneA04	Alien Bone	1	architecture\city\akila\unique\skeleton\ak_skeleton_alien_bonea04.nif	00e0bbbd0000a6bd000095bd00e0b73d0000a63d0000953d			000065BC	
+8C6	001C0DEE	AK_Skeleton_Alien_Pelvis01_Alt02	Alien Pelvis	3	architecture\city\akila\unique\skeleton\ak_skeleton_alien_pelvis01_alt02.nif	fd9f5bbe01c081be00000000fd9f5b3e01c0813e00a0373e			000065BC	
+8C7	001C0DEF	AK_Skeleton_Alien_Pelvis01_Alt03	Alien Pelvis	3	architecture\city\akila\unique\skeleton\ak_skeleton_alien_pelvis01_alt03.nif	fd9f5bbe01c081be00000000fd9f5b3e01c0813e00a0373e			000065BC	
+8C8	001C0DF0	AK_Skeleton_Alien_Pelvis01_Alt01	Alien Pelvis	3	architecture\city\akila\unique\skeleton\ak_skeleton_alien_pelvis01_alt01.nif	00600cbf00a054be0000000000600c3f00a0543e0040113f			000065BC	
+8C9	001C0DF1	AK_Skeleton_Alien_Skull01	Large Alien Skull	6	architecture\city\akila\unique\skeleton\ak_skeleton_alien_skull01.nif	00c031bf004087be0000000000c0313f0040873e00c0343f			000065BC	
+8CA	001C0E00	AK_Skeleton_Alien_BoneC01	Alien Bone	1	architecture\city\akila\unique\skeleton\ak_skeleton_alien_bonec01.nif	0040aabe253112beb9f22cbd0040aa3edb4e123e474d2c3d			000065BC	
+8CB	001C0E01	AK_Skeleton_Alien_BoneC02	Alien Bone	1	architecture\city\akila\unique\skeleton\ak_skeleton_alien_bonec02.nif	00c0d4be00e036be03c057bd00c0d43e00e0363efdbf573d			000065BC	
+8CC	001C0E02	AK_Skeleton_Alien_BoneC03	Alien Bone	1	architecture\city\akila\unique\skeleton\ak_skeleton_alien_bonec03.nif	00400abf49d66dbef8018cbd00400a3fb7a96d3e087e8c3d			000065BC	
+8CD	001DFC92	BioHazardBox01_lid01DecalsAdded	Biohazard Box Lid	0.5	setdressing\container\biohazardbox01_lid01.nif	0000afbe00809dbe000000000000af3e00809d3e00e0863d			000065BC	
+8CE	001DFC93	BioHazardBox01_open01DecalsAdded	Open Biohazard Box	2	setdressing\container\biohazardbox01_open01.nif	0020c7be00a096be000000000020c73e00a0963e00a01b3f			000065BC	
+8CF	001F3D02	MS_Skeleton_Human_Jaw	Human Jawbone	0.1	setdressing\humanbones\jaw.nif	f4d676bd22ac5dbdd0ab93baf4d6763d0b078f3d5d68803d			000065BC	
+8D0	001F3D03	MS_Skeleton_Human_Hand	Human Hand Bones	0.2	setdressing\humanbones\hand.nif	06afdabde08b2cbcb8ff0dbc76d8813dd230433ee470333d			000065BC	
+8D1	001F3D05	MS_Skeleton_Human_Ribcage	Human Rib Cage	0.8	setdressing\humanbones\ribcage.nif	846f1bbe6e229bbed015c7bc846f1b3e86a7d23e0ca3453e			000065BC	
+8D2	001F3D06	MS_Skeleton_Human_Skull	Human Skull	0.5	setdressing\humanbones\skull.nif	8e4d3abdb63f04be2004fabc55d7bf3d668c843d4a6c113e			000065BC	
+8D3	001F3D07	MS_Skeleton_Human_ShoulderBlade	Human Shoulder Blade	0.2	setdressing\humanbones\shoulderblade.nif	5c2580bd9044e3bd00ee52b9d815903db8a6d93d621ab33d			000065BC	
+8D4	001F3D08	MS_Skeleton_Human_UpperLeg	Human Thigh Bone	0.4	setdressing\humanbones\upperleg.nif	7ca452bd40de04bd387c67bbdc2c6a3d49bdd63eb08d843d			000065BC	
+8D5	002366C7	WasteBarrelDrum_Open01	Open Barrel	10	setdressing\container\wastebarreldrum_open01.nif	00209abe00209abe000084ba00209a3e00209a3e00c0753f	0200ca8512008b4c0f00	02	00128609,00348099,000065BC	
+8D6	002366CA	WasteBarrelDrum_Lid01	Barrel Lid	1.5	setdressing\container\wastebarreldrum_lid01.nif	0a2085be0a2085be000080b80020853e0020853e00007a3d			00128609,000065BC	
+8D7	00250EF5	CanisterStackable02_01	Stackable Canister	1.5	setdressing\container\canisterstackable02_01.nif	00a099be00c0f5bd00a019be0040993e00e0cc3d00a0193e			001736FF,00054473,000065BC	
+8D8	00250EF6	CanisterStackable01_01	Stackable Canister	1.5	setdressing\container\canisterstackable01_01.nif	00a099be00081abe0000000000a0993e00a8193e0060273e			001736FF,00054473,000065BC	
+8D9	002514EC	FoundJunk06b	Salvaged Computer	4	setdressing\found\foundjunk06b.nif	00e071be006082be0000000000e0713e0080823e00006a3e			000E15A0,000065BC	
+8DA	002514ED	FoundJunk06	Salvaged Computer	4	setdressing\found\foundjunk06.nif	0040e7bd00a04fbe000000000040e73d00a04f3e0000ff3e			000E15A0,000065BC	
+8DB	002514F5	FoundJunk05	Salvaged Pouch	0.5	setdressing\found\foundjunk05.nif	00c040be0060acbd00002ebb00c0403e0060ac3d00c0293e			000065BC	
+8DC	002514F7	FoundJunk04	Salvaged Drawer	1.5	setdressing\found\foundjunk04.nif	00e084be004034be0000000000e0843e0040343e00a06b3e			000065BC	
+8DD	002514FD	FoundJunk03	Salvaged Cushion	0.5	setdressing\found\foundjunk03.nif	00207ebe00a095be000093bc00207e3e00a0953e00e0e73d			000065BC	
+8DE	002514FF	FoundJunk02	Salvaged Cushion	0.5	setdressing\found\foundjunk02.nif	00402bbe00e026be00806abc00402b3e00e0263e0060ed3d			000065BC	
+8DF	00251503	FoundJunk01	Salvaged Cushion	0.5	setdressing\found\foundjunk01.nif	00a04ebe00003ebe0000fcba00a04e3e00c0423e0060fc3d			000065BC	
+8E0	00252014	RadiologySlidesSingle01	Radiology Slide	0.3	setdressing\radiologyslidessingle01.nif	000082bc00e071be00e0a7be0000823c00603e3e00c0a93e			000065BC	
+8E1	0025213A	MedSampler01	Medical Sampler	4	setdressing\interactivehavok\ih_medsampler01.nif	870288be00c093be0000000079fd873e020e9a3ec6b0083f			000065BC	
+8E2	002521C4	GenericCanister_01	Canister	1	setdressing\container\genericcanister_01.nif	006028be0000cdbd0000000000203e3e0000cd3d0000803e			00117040,001736FF,000065BC	
+8E3	002521C5	GenericCanister_02	Canister	1	setdressing\container\genericcanister_02.nif	006028be0000cdbd0000000000203e3e0000cd3d0060e63e			001736FF,000065BC	
+8E4	002521C6	GenericCanister_03	Large Canister	2	setdressing\container\genericcanister_03.nif	00c04cbe000000be0000000000c04c3e0000003e00c01e3f			001736FF,00054473,000065BC	
+8E5	002521D3	GenericCanister_04	Large Canister	2	setdressing\container\genericcanister_04.nif	00c04cbe000000be0000000000c04c3e0000003e0000d33e			001736FF,000065BC	
+8E6	00252223	BloodAnalyzer01	Blood Analyzer	5	setdressing\interactivehavok\ih_bloodanalyzer01.nif	00a099be00a099be0000c0b800a0993e00a0993ed0f6bf3e			000065BC	
+8E7	00252224	BloodAnalyzer02	Blood Analyzer	5	setdressing\interactivehavok\ih_bloodanalyzer02.nif	00a099be00a099be0000c0b800a0993e00a0993e5001c03e			000065BC	
+8E8	00252251	JuiceMixer01	Juice Mixer	2	setdressing\juicemixer\juicemixer01.nif	00a01abe00201ebe0000000000e0203e00401e3e00e0e63e			000065BC	
+8E9	00252252	JuiceMixerParts01	Juice Mixer Part	0.5	setdressing\juicemixer\juicemixerparts01.nif	00c01dbe00201ebe0000000000c01d3e00201e3e00a0923e			000065BC	
+8EA	00252253	JuiceMixerParts02	Juice Mixer Part	0.5	setdressing\juicemixer\juicemixerparts02.nif	00a019be00001bbe000020ba00e0193e00001b3e00a0373e			000065BC	
+8EB	00252255	Incubator01	Incubator	5	setdressing\incubator01.nif	002038be00c046be0000ef390020383e00c0463e0000713f			000065BC	
+8EC	0025585D	SpecimenContainerControlPanel01	Specimen Control Panel	3	setdressing\specimencontainercontrolpanel01.nif	00c0aabe000088be000000b800a0aa3e00a0903e0f91623e			000065BC	
+8ED	00257662	LuggyBot_Set_LargeCase01	Large Luggage Case	5	setdressing\interactivehavok\ih_luggybot_set_largecase01.nif	00e075be00405ebe0000883a00e0753e00a0643e0020593f			000065BC	
+8EE	00257663	LuggyBot_Set_LargeCase02	Large Luggage Case	5	setdressing\interactivehavok\ih_luggybot_set_largecase02.nif	02e075beff3f5ebe0000883a00e0753efe9f643e0020593f			0000F67C,000065BC	
+8EF	00257664	LuggyBot_Set_LargeCase03	Large Luggage Case	5	setdressing\interactivehavok\ih_luggybot_set_largecase03.nif	00e075be00405ebe0000883a00e0753e00a0643e0020593f			000065BC	
+8F0	00257A3F	LuggyBot_Set_SmallCase_03	Luggage Case	4	setdressing\interactivehavok\ih_luggybot_set_smallcase_03.nif	8f3281be704863bed7a3c13ae19a793e70ab633e03f6433f			000065BC	
+8F1	00257A40	LuggyBot_Set_SmallCase_01	Luggage Case	4	setdressing\interactivehavok\ih_luggybot_set_smallcase_01.nif	823481befb4b63be0200c23a0197793e00b0633e00f6433f			0000F67C,000065BC	
+8F2	00257A41	LuggyBot_Set_SmallCase_02	Luggage Case	4	setdressing\interactivehavok\ih_luggybot_set_smallcase_02.nif	8f3281be704863bed7a3c13ae19a793e70ab633e03f6433f			0000F67C,000065BC	
+8F3	0025B0F5	CoffeeMaker_01	Coffee Maker	3.5	setdressing\coffeemaker\coffeemaker_01.nif	002037be002047be0000c03800003e3e0080373e0040213f			0015815E,000065BC	
+8F4	00260E22	MedicalIVStand01	IV Stand	3	setdressing\interactivehavok\ih_medicalivstand01.nif	00c0c4be0040cfbe000090390020c33e0020a93eeae3eb3f			000065BC	
+8F5	00260E25	MedicalPatientMonitorStand01	Patient Monitor Stand	5	setdressing\medical\medicalpatientmonitor\medicalpatientmonitorstand01.nif	00c0c4be0040cfbe002094390020c33e0020a93e00e0a83f			000065BC	
+8F6	00261377	MedicalPatientMonitorDesk01	Desktop Patient Monitor	3	setdressing\medical\medicalpatientmonitor\medicalpatientmonitordesk01.nif	00602abe00e090be00803cbc0040283e00a0fd3d0080c23e			001736FF,000065BC	
+8F7	00261380	MedicalPatientMonitor01	Patient Monitor	7	setdressing\medical\medicalpatientmonitor\medicalpatientmonitor01.nif	00c0c4be0060cfbe0000a0390020c33e0020a93e0040cf3f			001736FF,000065BC	
+8F8	002E01D2	Canisterhookah_Container01	Hookah Container	0.3	setdressing\tablehookah01\canisterhookah_container01.nif	0200b6bdfeffb5bd000000000200b63dfeffb53d0000913e			000065BC	
+8F9	00373CD8	AK_Tool_Agriculture_01	Farming Tool	1.5	architecture\city\akila\unique\tools\ak_tool_agriculture_01.nif	00209abe00c052bd006091bf00209a3e0040383d00c0a63c			0036B953,000065BC	
+8FA	00373CD9	AK_Tool_Agriculture_02	Farming Tool	1.5	architecture\city\akila\unique\tools\ak_tool_agriculture_02.nif	00e080be00c03dbd00a097bf00e0803e00c0173d00804d3c			0036B95B,000065BC	
+8FB	00373CDA	AK_Tool_Agriculture_03	Farming Tool	1.5	architecture\city\akila\unique\tools\ak_tool_agriculture_03.nif	000043be00e09dbd00809ebf0040433e0040903d00004d3c			0036B960,000065BC	
+8FC	003EA3B9	Toaster02	Toaster	2	setdressing\interactivehavok\ih_toaster02.nif	00c041be0abbfabd000010ba0060423e0000f93df5a36b3e			000065BC	
+8FD	003EA3BB	Toaster01	Toaster	2	setdressing\interactivehavok\ih_toaster01.nif	00c041be48c577be000010ba0060423e0000f93d9492923e			000065BC	
+8FE	000E426A	SFBGS001_CremationUrn01	Cremation Urn	1	setdressing\dlc001\cremationurn\sfbgs001_cremationurn01.nif	00206abd00a062bd0000000000206a3d00a0623d00004a3e			000065BC	ShatteredSpace.esm
+8FF	0011FB1F	SFBGS001_GroatHorn01	Groat Horn	2	setdressing\dlc001\groathorns\sfbgs001_groathorn01.nif	00e07bbf00808abe0000acba00c0fa3e00e0ef3e00602f3f			000065BC	ShatteredSpace.esm
+900	0014211F	SFBGS001_TrashBag01_Moveable	Trash Bag	1.5	setdressing\dlc001\oracle\floatingobjects\sfbgs001_trashbag01_moveable.nif	0080a3be002098be000000000080a33e0020983e00c0513f			000065BC	ShatteredSpace.esm
+901	001520F9	SFBGS001_Cart_02_Standing01_Moveable	Hand Truck	5	setdressing\dlc001\oracle\floatingobjects\sfbgs001_cart_02_standing01.nif	00c0a0be006031bf000086bb00c0a03e000000000060ac3f			000065BC	ShatteredSpace.esm
+902	001520FC	SFBGS001_UtilityCart03A_Moveable	Utility Cart	8	setdressing\dlc001\oracle\floatingobjects\sfbgs001_utilitycart03a.nif	f6df04bf004092be000000000ae0043ffb1f923e0060943f			001736FF,000065BC	ShatteredSpace.esm
+903	001520FD	SFBGS001_Utility_Cart04B_Moveable	Utility Cart	8	setdressing\dlc001\oracle\floatingobjects\sfbgs001_utility_cart04b.nif	0020efbe008088be000000000020eb3e0080883e00206e3f			001736FF,000065BC	ShatteredSpace.esm
+904	001521E3	SFBGS001_StorageBinA_02_Moveable	Storage Bin	1	setdressing\dlc001\oracle\floatingobjects\sfbgs001_storagebina_02.nif	0060fdbe0060a6be0ad7a3b30060fd3e0060a63e4e6ea13e			001736FF,000065BC	ShatteredSpace.esm
+905	001521E4	SFBGS001_StorageBinA_03_Moveable	Storage Bin	1	setdressing\dlc001\oracle\floatingobjects\sfbgs001_storagebina_03.nif	00a079be00e0a7be000080b80000793e0060a73ed186063f			001736FF,000065BC	ShatteredSpace.esm
+906	001521E5	SFBGS001_StorageBinA_04_Moveable	Storage Bin	1	setdressing\dlc001\oracle\floatingobjects\sfbgs001_storagebina_04.nif	0060fdbe0060a6be0ad7a3b30060fd3e0060a63ed086063f			001736FF,000065BC	ShatteredSpace.esm
+907	001521E7	SFBGS001_Crate_MerchGen01B_Nobrand_Moveable	Merchandise Crate	5	setdressing\dlc001\oracle\floatingobjects\sfbgs001_crate_merchgen01b_nobrand.nif	006000bf008000bf0000fcba0060003f0080003f0000453f			0004B176,000065BC	ShatteredSpace.esm
+908	001521E8	SFBGS001_Crate_MerchGen01C_Nobrand_Moveable	Merchandise Crate	5	setdressing\dlc001\oracle\floatingobjects\sfbgs001_crate_merchgen01c_nobrand.nif	004000bf0040c1be0000fcba0060003f0000c13e0000053f			0004B176,000065BC	ShatteredSpace.esm
+909	001521E9	SFBGS001_Crate_MerchGen01A_Nobrand_Moveable	Merchandise Crate	5	setdressing\dlc001\oracle\floatingobjects\sfbgs001_crate_merchgen01a_nobrand.nif	004000bf00a000bf000000bb0060003f0080003f0080823f			0004B176,000065BC	ShatteredSpace.esm
+90A	00152C2F	SFBGS001_GroatPart_Leg01	Groat Leg	2	setdressing\dlc001\groatparts\sfbgs001_groatpart_leg01.nif	8af516be6e5a50be08328fbf760a313e92255f3ec42f1a3e			000065BC	ShatteredSpace.esm
+90B	00152C30	SFBGS001_GroatPart_Leg02	Groat Leg	2	setdressing\dlc001\groatparts\sfbgs001_groatpart_leg02.nif	0b01bdbdda3b88be18d593bfbd7f9d3e4dc8443e4457563e			000065BC	ShatteredSpace.esm
+90C	00152C33	SFBGS001_GroatPart_Feet01	Groat Foot	1	setdressing\dlc001\groatparts\sfbgs001_groatpart_feet01.nif	ec41debd3efad0bdca2011bf0a9f2e3ee1220d3e68f3293d			000065BC	ShatteredSpace.esm
+90D	00152C34	SFBGS001_GroatPart_Tail01	Groat Tail	1	setdressing\dlc001\groatparts\sfbgs001_groatpart_tail01.nif	71fb45be485425beaa566abf8fc4383eb82b793e6095563d			000065BC	ShatteredSpace.esm
+90E	0015BAFA	SFBGS001_FloodLamp_HandheldOn01_Moveable	Handheld Flood Lamp	0.6	setdressing\dlc001\oracle\floatingobjects\sfbgs001_floodlamp_handheldon01.nif	00203fbd008041bd0000683a0000693d00e03c3d00c0ed3e			000065BC	ShatteredSpace.esm
+90F	0009C7C2	SFBGS050_TerranArmada_RobotPart01_Arm_L_MovableStatic	Terran Robot Arm	2	setdressing\sfbgs050\robothanger\sfbgs050_terranarmada_robotpart01_arm_l_movablestatic.nif	b8a8a1bd52bb9abe662dacbd70ae7e3dac84af3ea092db3d			000065BC	SFBGS050.esm
+910	0009C7C3	SFBGS050_TerranArmada_RobotPart01_Head_MovableStatic	Terran Robot Head	2	setdressing\sfbgs050\robothanger\sfbgs050_terranarmada_robotpart01_head_movablestatic.nif	10ee08beaaf613bea7d633bef011093e56691e3e62a9383e			000065BC	SFBGS050.esm
+911	0009C7C4	SFBGS050_TerranArmada_RobotPart01_Arm_R_MovableStatic	Terran Robot Arm	2	setdressing\sfbgs050\robothanger\sfbgs050_terranarmada_robotpart01_arm_r_movablestatic.nif	947580bd511b9abe862daabd548a9d3dae04b03e8492dd3d			000065BC	SFBGS050.esm
+912	0009C7C5	SFBGS050_TerranArmada_RobotPart01_Hand_R_MovableStatic	Terran Robot Hand	0.5	setdressing\sfbgs050\robothanger\sfbgs050_terranarmada_robotpart01_hand_r_movablestatic.nif	fcea75bd835a58bdaa2d95bde8d4513dbe92df3d5e52853d			000065BC	SFBGS050.esm
+913	0009C7C6	SFBGS050_TerranArmada_RobotPart01_Hand_L_MovableStatic	Terran Robot Hand	0.5	setdressing\sfbgs050\robothanger\sfbgs050_terranarmada_robotpart01_hand_l_movablestatic.nif	5ebe59bd849a65bd9a2d95bd87a1723dbe12ca3d6e52853d			000065BC	SFBGS050.esm
+914	0009C7C7	SFBGS050_TerranArmada_RobotPart01_Foot_R_MovableStatic	Terran Robot Foot	1	setdressing\sfbgs050\robothanger\sfbgs050_terranarmada_robotpart01_foot_r_movablestatic.nif	4042aabdb45632beeaac8abda0bdb93d4c69133e2153f53d			000065BC	SFBGS050.esm
+915	0009C7C8	SFBGS050_TerranArmada_RobotPart01_Foot_L_MovableStatic	Terran Robot Foot	1	setdressing\sfbgs050\robothanger\sfbgs050_terranarmada_robotpart01_foot_l_movablestatic.nif	a0a8b8bdb7f632bed6ac8abd4057ab3d4a09133e3793f53d			000065BC	SFBGS050.esm
+916	0009C7C9	SFBGS050_TerranArmada_RobotPart01_Torso_MovableStatic	Terran Robot Torso	6	setdressing\sfbgs050\robothanger\sfbgs050_terranarmada_robotpart01_torso_movablestatic.nif	813861beb056d6bedc8986be6547653e5069e13e2c768a3e			000065BC	SFBGS050.esm
+917	0009C7CA	SFBGS050_TerranArmada_RobotPart01_Leg_R_MovableStatic	Terran Robot Leg	3	setdressing\sfbgs050\robothanger\sfbgs050_terranarmada_robotpart01_leg_r_movablestatic.nif	f00ecfbdaacd0bbf97160bbe7878003ea9c4ff3ee132ff3d			000065BC	SFBGS050.esm
+918	0009C7CB	SFBGS050_TerranArmada_RobotPart01_Leg_L_MovableStatic	Terran Robot Leg	3	setdressing\sfbgs050\robothanger\sfbgs050_terranarmada_robotpart01_leg_l_movablestatic.nif	888705beabcd0bbf87d60fbee0f0c43da7e4ff3e03d3f53d			000065BC	SFBGS050.esm
