@@ -397,3 +397,7 @@ BaseID	Type	EditorID	Name	Mass	Body	Kind	Item	Container	Bounds	Materials	Keyword
 003E970A	STAT	CandleGen_B02Lit	Candle	0.2	1	item	AD1		da4973bde1297dbd809b32bbeee76e3d942f683d731e863e			setdressing\candles\candlegen_d03_lit.nif
 003E970B	STAT	CandleGen_B03Lit	Candle	0.2	1	item	AD2		10ef74bdd2ac67bd809f41bbf8bc6b3dfc9e793d0edeb93e			setdressing\candles\candlegen_d04_lit.nif
 003E970C	STAT	CandleGen_D02Lit	Candle	0.2	1	item	AD3		3df35ebd52f35ebd000068b469f35e3d54f35e3d1828dd3d			setdressing\candles\candlegen_f02.nif
+0012358E	MSTT	IH_MedicalGenCart01	Medical Cart	8	frame	cart	AD4	AD5	dcfeafbefbbd34be0000f0b65ca4b03ed2e7363e3428713f			setdressing\interactivehavok\ih_medicalgencart01.nif
+00123590	MSTT	IH_MedicalGenCart01b	Medical Cart	8	frame	cart	AD6	AD7	05ffafbe2fbe34be0000f0b64da4b03ed466d43e3428713f			setdressing\interactivehavok\ih_medicalgencart01b.nif
+002632AC	STAT	MedicalGenCart01bStatic	Medical Cart	8	frame	cart	AD8	AD9	05ffafbe2fbe34be0000f0b64da4b03ed466d43e3428713f			setdressing\medical\medicalgencart01\medicalgencart01bstatic.nif
+002632AF	STAT	MedicalGenCart01Static	Medical Cart	8	frame	cart	ADA	ADB	dcfeafbefbbd34be0000f0b65ca4b03ed2e7363e3428713f			setdressing\medical\medicalgencart01\medicalgencart01static.nif

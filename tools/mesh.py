@@ -62,8 +62,8 @@ def usable(b):
         if any(abs(x-y)>1e-4 for x,y in zip(struct.unpack_from('<13f',d,8+4*extras(d)+8),(0,0,0,1,0,0,0,1,0,0,0,1,1))): return False
         k=up[k]
     return True
-def loose(b,bounds,mass,template,donor=None):
-    """donor: a movable mesh of the same object, whose physics is used as it is"""
+def loose(b,bounds,mass,template,donor=None,body=None):
+    """donor: a movable mesh of the same object, whose physics is used as it is. body: a finished physics blob"""
     n=Nif(b); cols=n.find('bhkNPCollisionObject'); phys=n.find('bhkPhysicsSystem'); assert cols and phys
     root=n.data(0); tr=struct.unpack_from('<13f',root,8+4*extras(root)+8)
     assert n.kind(0)=='NiNode' and all(abs(x-y)<1e-4 for x,y in zip(tr,(0,0,0,1,0,0,0,1,0,0,0,1,1))),'root is transformed'
@@ -76,6 +76,7 @@ def loose(b,bounds,mass,template,donor=None):
     if donor:
         m=Nif(donor); assert usable(donor)
         new=m.data(m.find('bhkPhysicsSystem')[0])
+    elif body: new=struct.pack('<I',len(body))+body
     else:
         new=box(template,bounds[:3],bounds[3:],RADIUS,mass,shapes(b)[1].most_common(1)[0][0]); new=struct.pack('<I',len(new))+new
     b=n.replaced(n.find('bhkPhysicsSystem')[0],new)

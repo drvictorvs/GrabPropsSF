@@ -107,6 +107,6 @@ jobs:
               git log --no-merges --format='- %s' -n 10 "$GITHUB_SHA"
             fi
             echo
-            echo "Install with a mod manager, or extract into Starfield's folder, and enable GrabPropsItems.esm. Requires SFSE and Address Library for SFSE Plugins; see the README. Objects that are fixed in the unmodded game, such as crates, pallets and lamps, also need meshes that the README explains how to build. Without them they stay fixed. Keep the mod enabled on any save where you have taken these items."
+            echo "Install with a mod manager, or extract into Starfield's folder, and enable GrabPropsItems.esm. Requires SFSE and Address Library for SFSE Plugins; see the README. The meshes are loose files, so loose files must be enabled. Keep the mod enabled on any save where you have taken these items."
           } > notes.md
           gh release create "$tag" "$ZIP" --target "$GITHUB_SHA" --title "Grab Props SF $VERSION" --notes-file notes.md

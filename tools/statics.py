@@ -6,7 +6,7 @@ Rows already in statics.tsv are never changed, moved or removed: their local IDs
 import csv, re, struct
 from collections import Counter
 from source import BASES, DLC, MASTERS, ROOT, bounds, mesh, path, placements, text
-from statics_rules import DONORS, RULES
+from statics_rules import DONORS, FRAMES, RULES
 from mesh import shapes
 
 JUNK = 0x65BC
@@ -51,7 +51,7 @@ def select():
             continue
         keys = [k for k, in struct.iter_unpack('<I', d.get(b'KWDA', b'')) if k != JUNK]
         yield dict(BaseID='%08X' % form, Type=sig, EditorID=editor, Name=r[0], Mass='%g' % r[1],
-                   Body='' if free else 'game' if path(d) in DONORS else '%g' % weigh(a, r[1]), Kind=r[2],
+                   Body='' if free else 'game' if path(d) in DONORS else 'frame' if path(d) in FRAMES else '%g' % weigh(a, r[1]), Kind=r[2],
                    Bounds=struct.pack('<6f', *a).hex(), Materials=d.get(b'MOLM', b'').hex(),
                    Keywords=','.join('%08X' % k for k in keys), Mesh=path(d))
 

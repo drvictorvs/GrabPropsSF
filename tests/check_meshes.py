@@ -3,7 +3,7 @@ import sys,csv,struct,re,hashlib
 from pathlib import Path
 from collections import Counter
 R=Path(__file__).resolve().parents[1]; sys.path[:0]=[str(R),str(R/'tools')]
-from source import *; from mesh import *; from nifedit import Nif; from tag import Tag; from statics_rules import DONORS,TOP; from make_items import own_mesh as outpath
+from source import *; from mesh import *; from nifedit import Nif; from tag import Tag; from statics_rules import DONORS,FRAMES,FRAME_MASS,TOP; from make_items import own_mesh as outpath
 OUT=R/'dist/Data/meshes'
 rows=list(csv.DictReader((R/'data/statics.tsv').open(encoding='ascii'),delimiter='\t')); bad=[]; C=Counter()
 def tree(b):
@@ -35,6 +35,20 @@ for r in rows:
         if m.data(m.find('bhkPhysicsSystem')[0])!=d: say('not the donor')
         x=bounds(mesh(DONORS[r['Mesh']])); y=bounds(b)
         if max(abs(u-v) for u,v in zip(x,y))>.03: say('donor size')
+    elif r['Body']=='frame':                                   # the frame's shape, unchanged, on one loose body
+        m=mesh(FRAMES[r['Mesh']]); C['frame']+=1; s,t=Tag(m,m.index(b'TAG0')-4),Tag(b,b.index(b'TAG0')-4)
+        def tell(t):
+            I=t.it; k=next(i for i,x in enumerate(I) if x[0] and t.nm(x[0]).endswith('bodyCinfoWithAttachment')); v=t.val(I[k][0],I[k][2]); c=t.val(I[v['shape'][1]][0],I[v['shape'][1]][2]); e=I[c['instances']['elements'][1]]
+            hulls=[]
+            for j in range(e[3]):
+                q=t.val(e[0],e[2]+j*t.sz(e[0])); y=I[q['shape'][1]]; w=t.val(y[0],y[2])['hull']; z=[I[w[g][1]] for g in('vertices','planes','faces','indices','faceLinks','vertexEdges')]
+                hulls.append((t.nm(y[0]),q['rotation'],str(q['translation']),[t.b[t.data+i[2]:t.data+i[2]+i[3]*t.sz(i[0])] for i in z]))
+            tree=I[c['boundingVolumeData']['simdTree']['nodes'][1]]
+            return I[k][3],v,c['aabb'],hulls,t.b[t.data+tree[2]:t.data+tree[2]+tree[3]*t.sz(tree[0])],t.val(I[1][0],I[1][2])['constraintCinfos'][1]
+        g,h=tell(s),tell(t)
+        if g[2:5]!=h[2:5]: say('frame shape changed')
+        if h[0]!=1 or h[5] or h[1]['motionType']!=2 or h[1]['collisionFilterInfo']!=4 or h[1]['mass']!=FRAME_MASS or not h[1]['massDistribution'][1]: say('frame body',h[0],h[1])
+        if max(abs(u-v) for u,v in zip(bounds(mesh(FRAMES[r['Mesh']])),bounds(b)))>1e-3: say('frame size')
     else:
         t=Tag(b,b.index(b'TAG0')-4); x=[i for i in t.it if i[0]]; v=t.val(x[3][0],x[3][2]); o=t.val(x[4][0],x[4][2])['obb']; e=list(bounds(b)); C['box']+=1
         for rx,z in TOP:

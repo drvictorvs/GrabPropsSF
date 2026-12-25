@@ -116,7 +116,11 @@ def check_files():
             a+=24+sz
         assert a==end
     assert a==len(m) and sorted(seen)==sorted(want)
-    print('Built files: version %s, SFSE exports and %d standalone records match.'%('.'.join(version),len(seen)))
+    data=root/'dist/Data/meshes'
+    have={'\\'.join(p.relative_to(data).parts) for p in data.rglob('*') if p.is_file()}
+    assert have=={w[3] for w in want.values() if w[3].startswith('grabpropssf\\')},'meshes missing or left over in dist/Data/meshes'
+    assert all((data/p.replace('\\','/')).read_bytes()[:20]==b'Gamebryo File Format' for p in have)
+    print('Built files: version %s, SFSE exports, %d standalone records and %d meshes match.'%('.'.join(version),len(seen),len(have)))
 
 
 if len(sys.argv)==3:check_game(*sys.argv[1:])

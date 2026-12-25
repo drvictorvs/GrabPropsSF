@@ -11,7 +11,7 @@ RULES=[
  ('AirPurifier01','Air Purifier',6,'item'),('(Med|Chem)Kit01Static0[12]',None,1,'item'),('FireExtinguisherBase01','Fire Extinguisher',1.6,'item'),
  ('GeneratorSmall01','Portable Generator',15,'item'),('PalletPlastic01','Plastic Pallet',4,'item'),('Toaster0[12]Static','Toaster',2,'item'),
  ('Seed_Accelerator01_Pod0\\d','Seed Pod',.1,'item'),
- ('UtilityCart0(3A|3B|4B)|IH_UtilityCart0(3A|4B)','Utility Cart',8,'cart'),
+ ('UtilityCart0(3A|3B|4B)|IH_UtilityCart0(3A|4B)','Utility Cart',8,'cart'),('IH_MedicalGenCart01b?|MedicalGenCart01b?Static','Medical Cart',8,'cart'),
  
  # Akila
  ('AK_Bag_Produce01_Empty','Empty Produce Bag',.2,'item'),('AK_Bag_Produce.*','Produce Bag',2,'item'),('AK_Bin_Metal01_Fruits','Fruit Bin',5,'item'),('AK_Bin_Metal01_Spices','Spice Bin',5,'item'),
@@ -76,6 +76,15 @@ RULES=[
 ]
 
 # Physics of a loose version of the same object in the game, found by equal bounds and parts. {mesh: donor mesh}
+# Carts with a frame of convex parts and loose drawers: one loose body with the frame's own shape (tools/frame.py).
+# {mesh: mesh with that frame}. The static versions have the same size and look.
+FRAMES={
+ 'setdressing\\interactivehavok\\ih_medicalgencart01.nif':'setdressing\\interactivehavok\\ih_medicalgencart01.nif',
+ 'setdressing\\interactivehavok\\ih_medicalgencart01b.nif':'setdressing\\interactivehavok\\ih_medicalgencart01b.nif',
+ 'setdressing\\medical\\medicalgencart01\\medicalgencart01static.nif':'setdressing\\interactivehavok\\ih_medicalgencart01.nif',
+ 'setdressing\\medical\\medicalgencart01\\medicalgencart01bstatic.nif':'setdressing\\interactivehavok\\ih_medicalgencart01b.nif',
+}
+FRAME_MASS=15 # as the game's own loose carts
 # Height at which the next one stands on it, where the rim goes higher. Measured from stacks in the Lodge.
 TOP=[('CrateStackable[AB]_0\\d',.66),('CrateStackable[A-D]_00Pallet_01',.10)]
 DONORS={

@@ -15,7 +15,7 @@ cl %flags% ..\tests\Host.cpp /Fe:Host.exe /link /INCREMENTAL:NO shell32.lib ole3
 Host.exe || exit /b 1
 Host.exe items || exit /b 1
 popd
-rem dist\Data now holds the mod. python tools\meshes.py adds the meshes of the fixed objects.
+rem dist\Data now holds the complete mod. Its meshes are in the repository (made by tools\meshes.py).
 copy /y build\GrabPropsItems.esm dist\Data\ >nul || exit /b 1
 copy /y build\GrabPropsSF.dll dist\Data\SFSE\Plugins\ >nul || exit /b 1
 copy /y build\GrabPropsSF.pdb dist\Data\SFSE\Plugins\ >nul || exit /b 1

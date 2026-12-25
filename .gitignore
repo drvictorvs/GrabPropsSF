@@ -20,6 +20,5 @@ obj/
 __pycache__/
 *.pyc
 
-# Game data: scan archives, and meshes built from them by tools/meshes.py
+# Scan archives made from an installed game
 scans/
-dist/Data/meshes/
