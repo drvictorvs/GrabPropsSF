@@ -5,6 +5,8 @@
 #include <cstdio>
 #include <cstring>
 #include <array>
+#include <string>
+#include <unordered_map>
 #include <cstddef>
 #include <limits>
 #include <mutex>
@@ -34,7 +36,7 @@ using Obj=void*;
 static_assert(sizeof(Obj)==8);
 
 Rules rules;
-fs::path logPath;
+fs::path logPath,dataPath;
 std::mutex writer;
 void note(const char* fmt,...) noexcept {
     if(logPath.empty())return;

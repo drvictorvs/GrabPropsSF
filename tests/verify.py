@@ -25,7 +25,7 @@ def check_game(exe, library):
         expected=bytes.fromhex(s)
         assert read(i,offset,len(expected))==expected,(i,offset)
     bindings=re.findall(r'bind\(x\.(\w+),(\d+),(0x[0-9a-f]+)\)',(root/'src/Install.inl').read_text())
-    assert len(bindings)==14
+    assert len(bindings)==27
     for name,num,a in bindings:
         assert rva(int(num))==int(a,16) and int(a,16)+32<game.OPTIONAL_HEADER.SizeOfImage,name
     ref(46117,0x71,399392,'488d05')
@@ -51,7 +51,16 @@ def check_game(exe, library):
     ref(59718,0x6d,410414,'488d05')
     at(59718,0x74,'488983e8000000')
     at(59718,0xd6,'c6432e2c')
-    print('Game code: 14 bindings, cell events, form layouts and pointer assignment match.')
+    # The container panel's button data and button press, and what they rely on.
+    slots=[a-game.OPTIONAL_HEADER.ImageBase for a in unpack_from('<2Q',read(436935,0x40,16))]
+    assert slots==[rva(86556),rva(86557)]
+    def leas(i,size):
+        code,start=read(i,0,size),rva(i)
+        return {start+k+7+unpack_from('<i',code,k+3)[0] for k in range(size-7) if code[k] in (0x48,0x4c) and code[k+1]==0x8d and code[k+2]&0xc7==5}
+    assert {rva(411665),rva(411656)}<=leas(61316,0x400)                 # container form
+    ref(64118,0x20,838299,'488d05')                                     # inventory change event
+    assert unpack_from('<Q',read(838299,0,8))[0]-game.OPTIONAL_HEADER.ImageBase==rva(413803)
+    print('Game code: 27 bindings, cell events, form layouts, pointer assignment and the container panel match.')
 
 
 def check_files():
@@ -64,10 +73,14 @@ def check_files():
     assert info[:8]==b'\1\0\0\0'+bytes([0,*map(int,reversed(version))])
     assert unpack_from('<16I',info,0x210)==(0x01100f40,)+(0,)*15
     assert info[8:].split(b'\0')[0]==b'GrabPropsSF'
-    table=list(csv.DictReader((root/'data/items.tsv').read_text().splitlines(),delimiter='\t'))
-    ini=(root/'dist/Data/SFSE/Plugins/GrabPropsSF.ini').read_text().splitlines()
-    models=[l[6:] for l in ini if l.startswith('Model=')]
-    assert len(models)==len(set(models)) and set(models)=={r['Mesh'] for r in table}
+    def rows(name): return list(csv.DictReader((root/'data'/name).read_text().splitlines(),delimiter='\t'))
+    want={}                                                               # local ID: record type, row, editor ID, mesh, flags
+    for r in rows('items.tsv'): want[int(r['LocalID'],16)]=(b'MISC',r,r['EditorID'],r['Mesh'],r['Flags'])
+    for r in rows('statics.tsv'):
+        mesh='grabpropssf\\'+r['Mesh'].removeprefix('setdressing\\') if r['Body'] else r['Mesh']
+        for key,sig,end in (('Item',b'MISC',''),('Container',b'CONT','_Container')):
+            if r[key]: want[int(r[key],16)]=(sig,r,r['EditorID']+end,mesh,'02' if r['Materials'] else '')
+    assert sorted(want)==list(range(0x800,0x800+len(want))) and max(want)<=0xfff
     m=(root/'build/GrabPropsItems.esm').read_bytes()
     def fields(start,stop):
         while start<stop:
@@ -80,23 +93,30 @@ def check_files():
     a=24+sz
     hdr=dict(fields(24,a))
     assert hdr[b'MAST']==b'Starfield.esm\0' and b'ONAM' not in hdr
-    assert unpack_from('<II',hdr[b'HEDR'],4)==(len(table)+1,0x1000800+len(table))
-    assert unpack_from('<4sI4sI',m,a)==(b'GRUP',len(m)-a,b'MISC',0)
-    a+=24
-    for n,row in enumerate(table,0x800):
-        sig,sz,flags,id0=unpack_from('<4sIII',m,a)
-        assert int(row['LocalID'],16)==n<=0xfff
-        assert (sig,flags,id0)==(b'MISC',0,0x1000000+n)
-        d=dict(fields(a+24,a+24+sz))
-        assert d[b'MODL']==row['Mesh'].encode()+b'\0'
-        assert d[b'FULL']==row['Name'].encode()+b'\0'
-        assert d[b'EDID']==b'GPSF_'+row['EditorID'].encode()+b'\0'
-        assert d.get(b'MOLM',b'').hex()==row['Materials']
-        assert d.get(b'XFLG',b'').hex()==row['Flags']
-        assert d[b'OBND'].hex()==row['Bounds'] and any(d[b'OBND'])
-        a+=24+sz
-    assert a==len(m)
-    print('Built files: version %s, SFSE exports, %d standalone MISC records and %d mesh rules match.'%('.'.join(version),len(table),len(models)))
+    assert unpack_from('<II',hdr[b'HEDR'],4)==(len(want)+2,0x1000800+len(want))
+    seen=[]
+    for group in (b'CONT',b'MISC'):
+        sig,sz,label,kind=unpack_from('<4sI4sI',m,a)
+        assert (sig,label,kind)==(b'GRUP',group,0)
+        end=a+sz
+        a+=24
+        while a<end:
+            sig,sz,flags,id0=unpack_from('<4sIII',m,a)
+            assert sig==group and flags==0 and id0>>24==1
+            expected,row,editor,mesh,xflg=want[id0&0xffffff]
+            seen.append(id0&0xffffff)
+            d=dict(fields(a+24,a+24+sz))
+            assert expected==group
+            assert d[b'MODL']==mesh.encode()+b'\0'
+            assert d[b'FULL']==row['Name'].encode()+b'\0'
+            assert d[b'EDID']==b'GPSF_'+editor.encode()+b'\0'
+            assert d.get(b'MOLM',b'').hex()==row['Materials']
+            assert d.get(b'XFLG',b'').hex()==xflg
+            assert d[b'OBND'].hex()==row['Bounds'] and any(d[b'OBND'])
+            a+=24+sz
+        assert a==end
+    assert a==len(m) and sorted(seen)==sorted(want)
+    print('Built files: version %s, SFSE exports and %d standalone records match.'%('.'.join(version),len(seen)))
 
 
 if len(sys.argv)==3:check_game(*sys.argv[1:])

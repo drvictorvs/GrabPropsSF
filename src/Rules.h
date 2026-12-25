@@ -29,8 +29,8 @@ inline std::string modelKey(std::string_view in) {
 }
 struct Rules {
     bool enabled=true,debug=true;
-    bool modBases=true, modPlacements=true, lodgeOnly=false;
-    std::unordered_set<std::string> allow,deny;
+    bool modBases=true, modPlacements=true, lodgeOnly=false, containers=true, hanging=true, fixedObjects=true, oldModels=false;
+    std::unordered_set<std::string> deny;
     std::unordered_set<U> excludeBase,excludeRef,excludeCell;
     bool load(const std::filesystem::path& file) {
         std::ifstream in(file);
@@ -46,13 +46,15 @@ struct Rules {
             if(key=="enabled"||key=="debug") {
                 if(v!="0"&&v!="1")return false;
                 (key=="enabled"?enabled:debug)=v=="1";
-            } else if(key=="modbases"||key=="modplacements"||key=="lodgeonly") {
+            } else if(key=="modbases"||key=="modplacements"||key=="lodgeonly"||key=="containers"||key=="hanging"||key=="fixedobjects") {
                 if(v!="0"&&v!="1")return false;
-                (key=="modbases"?modBases:key=="modplacements"?modPlacements:lodgeOnly)=v=="1";
-            } else if(key=="model"||key=="excludemodel") {
+                (key=="modbases"?modBases:key=="modplacements"?modPlacements:key=="containers"?containers:key=="hanging"?hanging:key=="fixedobjects"?fixedObjects:lodgeOnly)=v=="1";
+            } else if(key=="excludemodel") {
                 auto m=modelKey(v);
                 if(!m.ends_with(".nif")||m.find('*')!=m.npos)return false;
-                (key=="model"?allow:deny).insert(m);
+                deny.insert(m);
+            } else if(key=="model") {
+                oldModels=true; // the list of meshes to convert, up to 0.3.0
             } else if (key=="excludecell"||key=="excludebase"||key=="excluderef") {
                 if(v.starts_with("0x"))v.erase(0,2);
                 U id{};
@@ -61,11 +63,10 @@ struct Rules {
                 (key=="excludecell"?excludeCell:key=="excludebase"?excludeBase:excludeRef).insert(id);
             } else return false;
         }
-        return in.eof()&&!allow.empty();
+        return in.eof();
     }
     bool accepts(U ref,U base,const std::string& path) const {
-        if(!enabled||!ref||!base||excludeRef.contains(ref)||excludeBase.contains(base)||deny.contains(path))return false;
-        return allow.contains(path);
+        return enabled&&ref&&base&&!excludeRef.contains(ref)&&!excludeBase.contains(base)&&!deny.contains(path);
     }
 };
 }

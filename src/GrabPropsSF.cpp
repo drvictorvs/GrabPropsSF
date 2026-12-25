@@ -3,9 +3,14 @@
 #include <iterator>
 
 namespace gp {
-struct Entry {U base,local; const char* path;}; // base 0: an add-on's prop, matched by mesh
-struct AddOn {const char* name; bool medium; U probe; const char* path;};
+struct Entry {U base; U8 type; const char* path;};       // game base (29 STAT, 2C MSTT) and its mesh. Base 0: an add-on's prop, matched by mesh
+// Our item, our container or 0, whether the object is fixed in the game, whether the container can be
+// taken, whether it hangs on something, and the mesh of our forms.
+struct Form {U item,box; bool fixed,take,hung; const char* path;};
+struct AddOn {const char* name; bool medium; U probe; const char* path;}; // a movable object only this add-on defines
 #include "../build/Catalog.h"
+static_assert(std::size(entries)==std::size(forms));
+constexpr size_t kindCount=std::size(entries);
 struct Game {
     Obj* handler;
     Obj (*lookup)(U);
@@ -15,15 +20,26 @@ struct Game {
     void (*lock)(Obj);
     void (*unlock)(Obj);
     std::uint64_t (*release)(Obj);
-    Obj refTable,staticTable,staticModel,miscTable,miscModel;
+    Obj refTable,staticTable,staticModel,movableTable,movableModel,miscTable,miscModel,contTable,contModel;
+    // Taking a container and turning it back when dropped
+    Obj* player;
+    Obj* (*resolve)(Obj* out,const U* handle);  // strong reference, release after use
+    bool (*activate)(Obj player,Obj* ref);
+    Obj (*getChanged)();
+    Obj changedSource,changedTable;
+    Obj* panelTable;                            // HUDRolloverActivationQuickContainerListener
+    Obj panelButtons,panelPress;
 };
 Game g{};
 struct Array { U size,capacity; Obj* data; };
 static_assert(sizeof(Array)==16);
-std::array<Obj,std::size(entries)> items{};
+std::array<Obj,kindCount> items{},boxes{};
+std::unordered_map<U,size_t> byBase;            // game base -> row
+std::unordered_map<std::string,size_t> byMesh;  // type and mesh -> first row, for bases from mods and add-ons
+size_t activeKinds=0;
+std::string meshKey(U8 type,const std::string& path) {return char(type)+path;}
 std::atomic<bool> listening{};
 std::atomic<U> seen{}, swaps{};
-constexpr bool lodge(U id) {return id==0x1518e4||id==0x1518db||id==0x1518d8;}
 inline bool usable(Obj p) {return p && (reinterpret_cast<Ptr>(p)&7)==0;}
 inline bool validArray(Array a, U cap){
     return a.size<=a.capacity && a.capacity<=cap && (!a.size||usable(a.data));
@@ -58,30 +74,67 @@ U findPrefix(Obj handler) {
     }
     return 0;
 }
+struct Kind {U8 type; Obj Game::*table; size_t at; Obj Game::*model;};
+constexpr Kind kinds[]={
+    {0x24,&Game::contTable,0x110,&Game::contModel},{0x28,&Game::miscTable,0xf8,&Game::miscModel},
+    {0x29,&Game::staticTable,0xe8,&Game::staticModel},{0x2c,&Game::movableTable,0xe8,&Game::movableModel}};
+// Mesh of a form of a known type, or empty.
+std::string meshOf(Obj form) {
+    if(!usable(form))return {};
+    for(auto& k:kinds)
+        if(read<U8>(form,0x2e)==k.type)return read<Obj>(form,0)==g.*k.table?pathOf(form,k.at,g.*k.model):std::string{};
+    return {};
+}
+Obj bindForm(U id,U8 type,const char* path) {
+    Obj form=g.lookup(id);
+    if(!usable(form)||read<U>(form,0x28)!=id||read<U8>(form,0x2e)!=type||(read<U>(form,0x20)&0x20)){
+        note("Missing or invalid form %08X. Check the companion version.",id);
+        return nullptr;
+    }
+    auto mesh=meshOf(form);
+    if(mesh!=path){
+        note("Form %08X mesh mismatch. Expected %s, got '%s'.",id,path,mesh.c_str());
+        return nullptr;
+    }
+    return form;
+}
+// Objects that are fixed in the game need our copy of their mesh, with a body that can move.
+constexpr std::string_view ownMeshes="grabpropssf\\";
+bool isInstalled(const char* path) {
+    std::error_code error;
+    return fs::is_regular_file(dataPath/L"meshes"/path,error);
+}
+bool (*hasMesh)(const char* path)=&isInstalled;
 bool bindItems(U prefix) {
     if((prefix&0xff000fff)!=0xfe000000)return false;
-    decltype(items) temp{};
-    for(size_t i=0;i<temp.size();i++){
-        const Entry& e=entries[i];
-        const U id=prefix|e.local;
-        Obj item=g.lookup(id);
-        if(!usable(item)||read<Obj>(item,0)!=g.miscTable||read<U>(item,0x28)!=id||
-           read<U8>(item,0x2e)!=0x28||(read<U>(item,0x20)&0x20)){
-            note("Missing or invalid MISC %08X. Check the companion version.",id);
-            return false;
+    decltype(items) item{},box{};
+    decltype(byBase) bases;
+    decltype(byMesh) meshes;
+    size_t own=0,missing=0,fixed=0;
+    for(size_t i=0;i<kindCount;i++){
+        const Form& e=forms[i];
+        item[i]=bindForm(prefix|e.item,0x28,e.path);
+        if(!item[i])return false;
+        if(e.box&&!(box[i]=bindForm(prefix|e.box,0x24,e.path)))return false;
+        if(e.fixed){
+            ++fixed;
+            if(!rules.fixedObjects)continue;
+            if(std::string_view(e.path).starts_with(ownMeshes)){
+                ++own;
+                if(!hasMesh(e.path)){++missing;continue;}
+            }
         }
-        auto mesh=pathOf(item,0xf8,g.miscModel);
-        if(mesh!=e.path){
-            note("MISC %08X mesh mismatch. Expected %s, got '%s'.",id,e.path,mesh.c_str());
-            return false;
-        }
-        temp[i]=item;
+        if(entries[i].base)bases.emplace(entries[i].base,i);
+        meshes.emplace(meshKey(entries[i].type,entries[i].path),i);
     }
-    items=temp;
+    if(!rules.fixedObjects)note("FixedObjects=0. %zu kinds that are fixed in the game stay fixed.",fixed);
+    else if(missing)note("%zu of %zu fixed kinds have no mesh in Data\\meshes\\grabpropssf and stay fixed.",missing,own);
+    activeKinds=kindCount-(rules.fixedObjects?missing:fixed);
+    items=item;boxes=box;byBase=std::move(bases);byMesh=std::move(meshes);
     return true;
 }
 // Official add-ons load at a different index for everyone. Find each one through
-// a prop it is known to define, so its scripted or linked placements can be skipped.
+// an object it is known to define, so its scripted or linked placements can be skipped.
 std::array<U8,256> fullOwner{},mediumOwner{}; // add-on number from 1, or 0
 void findAddOns() {
     fullOwner={};mediumOwner={};
@@ -91,8 +144,7 @@ void findAddOns() {
         for(U i=a.medium?0u:1u;i<(a.medium?0x100u:0xfdu)&&!found;++i) {
             const U id=a.probe|(a.medium?0xfd000000u|(i<<16):i<<24);
             Obj form=g.lookup(id);
-            if(!usable(form)||read<Obj>(form,0)!=g.staticTable||read<U>(form,0x28)!=id||
-               pathOf(form,0xe8,g.staticModel)!=a.path)continue;
+            if(!usable(form)||read<U>(form,0x28)!=id||read<U8>(form,0x2e)!=0x2c||meshOf(form)!=a.path)continue;
             (a.medium?mediumOwner:fullOwner)[i]=static_cast<U8>(n+1);
             found=id;
         }
@@ -107,17 +159,22 @@ bool isBlocked(U id) {
     const U key=(owner<<24)|(id&(top==0xfd?0xffffu:0xffffffu));
     return owner&&std::binary_search(std::begin(blockedAddOns),std::end(blockedAddOns),key);
 }
-Obj match(U refID,U baseID,const std::string& path) {
-    if(!rules.accepts(refID,baseID,path))return nullptr;
-    bool vanilla=(baseID>>24)==0;
-    if(!vanilla&&(!rules.modBases||(baseID>>24)==0xff))return nullptr;
-    // Exact base preserves material variants. An unknown mod base with a
-    // supported mesh gets the first variant of that mesh in the catalog.
-    for(size_t i=0;i<items.size();++i) {
-        auto& e=entries[i];
-        if((!vanilla||baseID==e.base)&&path==e.path)return items[i];
+Obj match(U refID,U baseID,U8 type,const std::string& path) {
+    if(path.empty()||!rules.accepts(refID,baseID,path))return nullptr;
+    size_t row;
+    if((baseID>>24)==0){ // the exact base keeps its material variant
+        auto it=byBase.find(baseID);
+        if(it==byBase.end())return nullptr;
+        row=it->second;
+    } else {             // a mod's base with a known mesh gets the first variant of that mesh
+        if(!rules.modBases||(baseID>>24)==0xff)return nullptr;
+        auto it=byMesh.find(meshKey(type,path));
+        if(it==byMesh.end())return nullptr;
+        row=it->second;
     }
-    return nullptr;
+    if(entries[row].type!=type||path!=entries[row].path)return nullptr;
+    if(forms[row].hung&&!rules.hanging)return nullptr;
+    return rules.containers&&boxes[row]?boxes[row]:items[row];
 }
 // Normal load-time assignment in 63144 +C68..+C95 retains a strong TESForm
 // pointer with packed increment 0x80000200001 and releases via 38742.
@@ -138,25 +195,22 @@ bool assign(Obj ref,Obj old,Obj item) noexcept {
 bool convert(Obj ref,U cellID) {
     if(!usable(ref)||read<Obj>(ref,0)!=g.refTable||read<U8>(ref,0x2e)!=0x4a)return false;
     const U id=read<U>(ref,0x28);
-    const bool sample=lodge(id);
     if(!id||(id>>24)==0xff||(!rules.modPlacements&&(id>>24)!=0)||
-       (rules.lodgeOnly&&(!sample||cellID!=0x6bb29)))return false;
+       (rules.lodgeOnly&&cellID!=0x6bb29))return false;
     auto old=read<Obj>(ref,0x98);
     if(!usable(old))return false;
     const U base=read<U>(old,0x28), flags=read<U>(ref,0x20);
-    if(sample&&rules.debug)note("Lodge %08X base=%08X type=%02X flags=%08X",id,base,unsigned(read<U8>(old,0x2e)),flags);
-    if(read<U8>(old,0x2e)!=0x2c||read<Obj>(old,0)!=g.staticTable)return false;
-    if((flags&0x820)||(read<U>(old,0x20)&0x20)||read<Obj>(old,0x180)||isBlocked(id))return false;
-    auto mesh=pathOf(old,0xe8,g.staticModel);
-    auto item=match(id,base,mesh);
-    if(!item) {
-        if(sample&&rules.debug)note("Lodge %08X excluded or unmatched mesh '%s'",id,mesh.c_str());
-        return false;
-    }
+    const U8 type=read<U8>(old,0x2e);
+    if(type!=0x29&&type!=0x2c)return false;
+    if((flags&0x820)||(read<U>(old,0x20)&0x20)||((base>>24)==0&&!byBase.contains(base))||isBlocked(id))return false;
+    if(type==0x2c&&read<Obj>(old,0x180))return false; // destructible
+    auto mesh=meshOf(old);
+    auto item=match(id,base,type,mesh);
+    if(!item)return false;
     if(!assign(ref,old,item))return false;
     auto count=swaps.fetch_add(1,std::memory_order_relaxed)+1;
-    if(rules.debug&&(sample||count<=8))
-        note("Assigned ref=%08X MSTT=%08X MISC=%08X",id,base,read<U>(item,0x28));
+    if(rules.debug&&count<=400)
+        note("Assigned ref=%08X %s=%08X %s=%08X",id,type==0x29?"STAT":"MSTT",base,read<U8>(item,0x2e)==0x24?"CONT":"MISC",read<U>(item,0x28));
     return true;
 }
 struct CellLock {
@@ -203,6 +257,7 @@ U onCell(Sink*,const Event* e,Obj source) noexcept {
 }
 constexpr SinkTable sinkTable{&onDestroy,&onCell};
 Sink sink{&sinkTable};
+#include "Containers.inl"
 struct Message {const char* sender; U type,length; void* data;};
 struct Messaging {U version; bool (*subscribe)(U,const char*,void (*)(Message*));};
 void onMessage(Message* message) noexcept {
@@ -211,15 +266,16 @@ void onMessage(Message* message) noexcept {
         U prefix=findPrefix(*g.handler);
         if(!prefix){note("Inactive. Enable GrabPropsItems.esm as a small master in MO2's Plugins tab.");return;}
         if(!bindItems(prefix)){note("Inactive. Inventory catalog verification failed.");return;}
+        findAddOns();
         auto source=g.getAttach();
         if(!source||source!=g.source||read<Obj>(source,0)!=g.sourceTable) {
             note("Inactive. CellAttachDetachEvent source mismatch.");return;
         }
-        findAddOns();
         listening.store(true,std::memory_order_release);
         g.registerSink(source,&sink);
-        note("Ready. GrabPropsItems.esm %08X, %zu inventory items, %zu enabled mesh paths, %zu exclusions. Listening for cell attach.",
-             prefix,items.size(),rules.allow.size(),std::size(blocked)+std::size(blockedAddOns));
+        if(rules.containers)startContainers();
+        note("Ready. GrabPropsItems.esm %08X, %zu of %zu kinds of object, %zu skipped placements, crates are %s.",
+             prefix,activeKinds,kindCount,std::size(blocked)+std::size(blockedAddOns),rules.containers?"containers":"items");
     } catch(...){listening.store(false);note("Inactive. Error during SFSE data load.");}
 }
 }

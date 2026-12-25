@@ -1,9 +1,10 @@
-"""Check the built meshes and master against their sources."""
+"""Compare the meshes built by tools/meshes.py with their sources. Needs the scan archives in scans/."""
 import sys,csv,struct,re,hashlib
 from pathlib import Path
 from collections import Counter
-R=Path(__file__).resolve().parent; sys.path[:0]=[str(R),str(R/'tools')]
-from source import *; from mesh import *; from nifedit import Nif; from tag import Tag; from rules import DONORS,TOP; from make import outpath
+R=Path(__file__).resolve().parents[1]; sys.path[:0]=[str(R),str(R/'tools')]
+from source import *; from mesh import *; from nifedit import Nif; from tag import Tag; from statics_rules import DONORS,TOP; from make_items import own_mesh as outpath
+OUT=R/'dist/Data/meshes'
 rows=list(csv.DictReader((R/'data/statics.tsv').open(encoding='ascii'),delimiter='\t')); bad=[]; C=Counter()
 def tree(b):
     n=Nif(b); out=[]; cols=[]
@@ -20,7 +21,7 @@ seen=set()
 for r in rows:
     out=outpath(r)
     if not r['Body'] or out in seen: continue
-    seen.add(out); a=mesh(r['Mesh']); b=(R/'mod/meshes'/out.replace('\\','/')).read_bytes(); na,ta,ca=tree(a); n,tb,cb=tree(b); say=lambda *w: bad.append((r['EditorID'],*w))
+    seen.add(out); a=mesh(r['Mesh']); b=(OUT/out.replace('\\','/')).read_bytes(); na,ta,ca=tree(a); n,tb,cb=tree(b); say=lambda *w: bad.append((r['EditorID'],*w))
     if ta!=tb: say('parts differ')
     if len(b)-n.foot!=len(a)-na.foot: say('end')
     c=n.find('bhkNPCollisionObject'); p=n.find('bhkPhysicsSystem')
@@ -41,19 +42,7 @@ for r in rows:
         g=[o[12+i]-o[3+4*i]-RADIUS for i in range(3)]+[o[12+i]+o[3+4*i]+RADIUS for i in range(3)]
         if max(abs(u-w) for u,w in zip(g,e))>1e-3: say('box size',g,e)
         if v['motionType']!=2 or v['collisionFilterInfo']!=4 or abs(v['mass']-float(r['Body']))>.01 or not 1<=v['mass']<=45: say('body',v['motionType'],v['mass'])
-files={str(p.relative_to(R/'mod/meshes')).replace('/','\\') for p in (R/'mod/meshes').rglob('*.nif')}
+files={str(p.relative_to(OUT)).replace('/','\\') for p in OUT.rglob('*.nif')}
 if files!=seen: bad.append(('files',files^seen))
-# master
-e=(R/'mod/GrabStaticsSF.esm').read_bytes(); ids={}; i=24+struct.unpack_from('<I',e,4)[0]
-while i<len(e):
-    k,s,g=struct.unpack_from('<4sI4s',e,i); assert k==b'GRUP'; end=i+s; i+=24
-    while i<end:
-        k,s,fl,f=struct.unpack_from('<4sIII',e,i); d={}; q=i+24
-        while q<i+24+s: kk,z=struct.unpack_from('<4sH',e,q); d[kk]=e[q+6:q+6+z]; q+=6+z
-        assert k==g and q==i+24+s and f>>24==1 and f&0xffffff not in ids; ids[f&0xffffff]=(k.decode(),d); i=q
-for r in rows:
-    for k,sig in(('Item','MISC'),('Container','CONT')):
-        if not r[k]: continue
-        s,d=ids.pop(int(r[k],16)); 
-        if s!=sig or d[b'MODL'][:-1].decode()!=outpath(r) or d[b'FULL'][:-1].decode()!=r['Name'] or b'MOLM' in d and d[b'MOLM']!=BASES[int(r['BaseID'],16)][2][b'MOLM']: bad.append((r['EditorID'],'record'))
-print(len(rows),'kinds,',len(seen),'meshes',dict(C),'| records left over',len(ids),'| problems',bad[:10],len(bad))
+print(len(seen),'meshes',dict(C),'| problems',len(bad),bad[:10])
+sys.exit(bool(bad))

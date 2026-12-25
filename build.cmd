@@ -13,8 +13,9 @@ set "flags=/nologo /std:c++20 /utf-8 /permissive- /EHsc /MT /O2 /W4 /WX /Zi /Zc:
 cl %flags% /LD ..\src\GrabPropsSF.cpp /Fe:GrabPropsSF.dll /link /INCREMENTAL:NO /DEBUG:FULL /OPT:REF /OPT:ICF /PDBALTPATH:%%_PDB%% shell32.lib ole32.lib || exit /b 1
 cl %flags% ..\tests\Host.cpp /Fe:Host.exe /link /INCREMENTAL:NO shell32.lib ole32.lib || exit /b 1
 Host.exe || exit /b 1
+Host.exe items || exit /b 1
 popd
-rem dist\Data now holds the complete mod.
+rem dist\Data now holds the mod. python tools\meshes.py adds the meshes of the fixed objects.
 copy /y build\GrabPropsItems.esm dist\Data\ >nul || exit /b 1
 copy /y build\GrabPropsSF.dll dist\Data\SFSE\Plugins\ >nul || exit /b 1
 copy /y build\GrabPropsSF.pdb dist\Data\SFSE\Plugins\ >nul || exit /b 1

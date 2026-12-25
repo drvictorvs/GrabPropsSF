@@ -1,4 +1,4 @@
-"""Which fixed statics become loose, what they are called and what they weigh.
+"""Which fixed objects become loose, what they are called and what they weigh.
 
 (editor ID pattern, name, inventory mass, kind). First match wins, no match leaves the object alone.
 Kinds: item; box, a container that can also be taken; cart, a container that can only be dragged.

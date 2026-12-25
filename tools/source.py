@@ -1,11 +1,11 @@
-"""Reads the archives made by ../../tools/scan_props.py and scan_meshes.py, from statics/scans or the folder in GP_SCANS."""
+"""Reads the archives made by scan_props.py and scan_meshes.py, from scans/ or the folder in GP_SCANS."""
 import os,sys,zipfile,struct,json
 from pathlib import Path
-MAIN=Path(__file__).resolve().parents[2]/'tools'; sys.path.insert(0,str(MAIN))
+ROOT=Path(__file__).resolve().parents[1]; sys.path.insert(1,str(ROOT))
 from scan_props import fields,body,HEAD
 from tag import Tag
 from nif import bounds as _bounds
-D=Path(os.environ.get('GP_SCANS',Path(__file__).resolve().parents[1]/'scans')); A=zipfile.ZipFile(D/'GrabPropsSF-scan.zip'); B=zipfile.ZipFile(D/'GrabPropsSF-meshes.zip'); NA,NB=set(A.namelist()),set(B.namelist())
+D=Path(os.environ.get('GP_SCANS',ROOT/'scans')); A=zipfile.ZipFile(D/'GrabPropsSF-scan.zip'); B=zipfile.ZipFile(D/'GrabPropsSF-meshes.zip'); NA,NB=set(A.namelist()),set(B.namelist())
 def text(d,k): return d.get(k,b'').rstrip(b'\0').decode('utf-8','replace')
 def path(d): return text(d,b'MODL').lower().replace('/','\\')
 def mesh(p): q='meshes/'+p.replace('\\','/'); return B.read(q) if q in NB else A.read(q)
@@ -22,7 +22,7 @@ BASES.update((f,r) for f,r in records(A.read('groups/Starfield.esm/MSTT.bin'),'M
 MASTERS={}
 # An official plugin and a movable prop of its own that tells at run time where it is loaded.
 DLC={'ShatteredSpace.esm':(0x0E426A,None),'SFBGS003.esm':(0xF52F,None),'SFBGS00D.esm':(0x011BC6,None),'SFBGS050.esm':(0x09C7C2,None)}
-for l in (MAIN.parent/'data/exclusions-dlc.txt').read_text('ascii').splitlines():
+for l in (ROOT/'data/exclusions-dlc.txt').read_text('ascii').splitlines():
     if l[0]=='#': _,n,k,pr,m=l.split('\t'); assert int(pr,16)==DLC[n][0]; DLC[n]=(int(pr,16),m)
 def placements():
     """(plugin, [(ref, base, flags, tags)]) for statics and movables, base game first"""

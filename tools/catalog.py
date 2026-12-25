@@ -164,8 +164,11 @@ def main():
         r['Plugin'] = r.get('Plugin') or ''
     before = len(rows)
     known = {int(r['BaseID'], 16) for r in rows if not r['Plugin']} | {r['Mesh'] for r in rows}
-    for row in new_rows(scan, known):
-        row['LocalID'] = '%03X' % (0x800 + len(rows))
+    statics = csv.DictReader((ROOT / 'data/statics.tsv').read_text('ascii').splitlines(), delimiter='\t')
+    used = [int(r['LocalID'], 16) for r in rows] + [int(r[k], 16) for r in statics for k in ('Item', 'Container') if r[k]]
+    for free, row in enumerate(new_rows(scan, known), max(used) + 1):   # one number range for both tables
+        assert free <= 0xFFF
+        row['LocalID'] = '%03X' % free
         rows.append(row)
     source.write_text('\n'.join(['\t'.join(COLUMNS)] + ['\t'.join(r[c] for c in COLUMNS) for r in rows]) + '\n', 'ascii')
 
@@ -182,10 +185,6 @@ def main():
         dlc += ['#\t%s\t%s\t%06X\t%s' % (plugin, 'medium' if medium else 'full', probe, path)] + ['%06X' % i for i in refs]
     (ROOT / 'data/exclusions-dlc.txt').write_text('\n'.join(dlc) + '\n', 'ascii')
 
-    rules = ROOT / 'dist/Data/SFSE/Plugins/GrabPropsSF.ini'
-    ini = rules.read_text('ascii')
-    head = ini[:ini.index('Model=' + min(r['Mesh'] for r in rows[:before]))]
-    rules.write_text(head + ''.join('Model=%s\n' % m for m in sorted({r['Mesh'] for r in rows})), 'ascii')
     print('%d items (%d new), %d meshes' % (len(rows), len(rows) - before, len({r['Mesh'] for r in rows})))
     for owner in ['starfield.esm'] + [p.lower() for p in DLC]:
         print('  %-20s %6d placements, %5d excluded' % (owner, sum(k[0] == owner for k in home), sum(k[0] == owner for k in skip)))

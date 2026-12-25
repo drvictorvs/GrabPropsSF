@@ -33,8 +33,21 @@ struct Library {
         bind(x.unlock,35983,0x2c45a0);
         bind(x.release,38742,0x384600);
         bind(x.refTable,413258,0x4b95fb8);
-        bind(x.staticTable,410416,0x4b77678);
-        bind(x.staticModel,410414,0x4b77af0);
+        bind(x.staticTable,411800,0x4b88020);
+        bind(x.staticModel,411796,0x4b88438);
+        bind(x.movableTable,410416,0x4b77678);
+        bind(x.movableModel,410414,0x4b77af0);
+        bind(x.contTable,411665,0x4b86600);
+        bind(x.contModel,411656,0x4b863c0);
+        bind(x.player,922868,0x5f43230);
+        bind(x.resolve,35638,0x2b65e0);
+        bind(x.activate,102689,0x1a368a0);
+        bind(x.getChanged,64118,0xb994d0);
+        bind(x.changedSource,838299,0x5977ba8);
+        bind(x.changedTable,413803,0x4b98240);
+        bind(x.panelTable,436935,0x4c5c348);
+        bind(x.panelButtons,86556,0x1480770);
+        bind(x.panelPress,86557,0x1480af0);
         bind(x.miscTable,411780,0x4b87a48);
         bind(x.miscModel,411762,0x4b87800);
         return ok;
@@ -51,10 +64,12 @@ bool loadPlugin(const Load* api) {
     auto bin=fs::path(buf);
     if(_wcsicmp(bin.filename().c_str(),L"Starfield.exe"))return false;
     auto dir=bin.parent_path()/L"Data"/L"SFSE"/L"Plugins";
+    dataPath=bin.parent_path()/L"Data";
     if(!rules.load(dir/L"GrabPropsSF.ini")){
-        note("Missing, empty or invalid GrabPropsSF.ini");return false;
+        note("Missing or invalid GrabPropsSF.ini");return false;
     }
     if(!rules.enabled){note("Disabled in INI");return true;}
+    if(rules.oldModels)note("Model= lines from an older INI are ignored. Use ExcludeModel to leave a mesh alone.");
     auto base=reinterpret_cast<Byte*>(GetModuleHandleW(nullptr));
     auto nt=reinterpret_cast<const IMAGE_NT_HEADERS64*>(base+reinterpret_cast<const IMAGE_DOS_HEADER*>(base)->e_lfanew);
     Library lib(base,nt->OptionalHeader.SizeOfImage,dir/L"versionlib-1-16-244-0.bin");
