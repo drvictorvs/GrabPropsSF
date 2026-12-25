@@ -1,5 +1,10 @@
-# Statics test
+# Statics test (experiment)
 
-An experiment, not part of a release: can plain statics (STAT) become items the way movable statics (MSTT) do?
+Makes plain statics (STAT) in the Lodge loose, as items or as containers. Not part of a release.
 
-It converts 12 objects in the Lodge. Ten get a copy of their mesh with a movable box in place of the fixed collision. Two keep the game's mesh, which can already move, and serve as a control. `make_test.py` builds the item master, the C++ table and the meshes from a `tools/scan_meshes.py` archive. The meshes are derived from the game's files, so they are not in this repository. The scripts keep the folder paths of the machine they were written on.
+- Test 1: 12 statics become items (MISC) with the game's box physics.
+- Test 2: adds a produce bag, a water container, a utility cart and four kinds of crate.
+  - The cart (MSTT with a fixed body) becomes a container that can be dragged. Its mesh gets one body, taken from the game's own movable cart.
+  - The crates become containers (CONT). While a crate is empty, the plugin turns the panel's Take button back on, and pressing it takes the crate as an item. A dropped crate becomes a container again. See `src/Containers.inl`.
+
+`make_test.py` builds the master, the C++ table and the meshes from scans of an installed game. The meshes derive from the game's files, so they are not included here. `check.py` checks them. Both use fixed paths from the machine they were written on.

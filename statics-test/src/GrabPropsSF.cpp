@@ -3,7 +3,9 @@
 #include <iterator>
 
 namespace gp {
-struct Entry {U base,local; const char *path,*item;}; // the static's mesh, the item's mesh
+struct Form {U local; U8 type; const char* path;};          // one of our forms: 28 item, 24 container
+struct Pair {U box,item;};                                  // a container and the item it becomes when taken
+struct Entry {U base; U8 type; U form; const char* path;};  // game base (29 STAT, 2C MSTT) and the form it becomes
 #include "Catalog.h"
 struct Game {
     Obj* handler;
@@ -14,12 +16,20 @@ struct Game {
     void (*lock)(Obj);
     void (*unlock)(Obj);
     std::uint64_t (*release)(Obj);
-    Obj refTable,staticTable,staticModel,miscTable,miscModel; // here "static" is STAT, not MSTT
+    Obj refTable,staticTable,staticModel,movableTable,movableModel,miscTable,miscModel,contTable,contModel;
+    // Taking a container and turning it back when dropped
+    Obj* player;
+    Obj* (*resolve)(Obj* out,const U* handle);  // strong reference, release after use
+    bool (*activate)(Obj player,Obj* ref);
+    Obj (*getChanged)();
+    Obj changedSource,changedTable;
+    Obj* panelTable;                            // HUDRolloverActivationQuickContainerListener
+    Obj panelButtons,panelPress;
 };
 Game g{};
 struct Array { U size,capacity; Obj* data; };
 static_assert(sizeof(Array)==16);
-std::array<Obj,std::size(entries)> items{};
+std::array<Obj,std::size(forms)> items{};
 std::atomic<bool> listening{};
 std::atomic<U> seen{}, swaps{};
 inline bool usable(Obj p) {return p && (reinterpret_cast<Ptr>(p)&7)==0;}
@@ -56,21 +66,31 @@ U findPrefix(Obj handler) {
     }
     return 0;
 }
+struct Kind {U8 type; Obj Game::*table; size_t at; Obj Game::*model;};
+constexpr Kind kinds[]={
+    {0x24,&Game::contTable,0x110,&Game::contModel},{0x28,&Game::miscTable,0xf8,&Game::miscModel},
+    {0x29,&Game::staticTable,0xe8,&Game::staticModel},{0x2c,&Game::movableTable,0xe8,&Game::movableModel}};
+// Mesh of a form of a known type, or empty.
+std::string meshOf(Obj form) {
+    if(!usable(form))return {};
+    for(auto& k:kinds)
+        if(read<U8>(form,0x2e)==k.type)return read<Obj>(form,0)==g.*k.table?pathOf(form,k.at,g.*k.model):std::string{};
+    return {};
+}
 bool bindItems(U prefix) {
     if((prefix&0xff000fff)!=0xfe000000)return false;
     decltype(items) temp{};
     for(size_t i=0;i<temp.size();i++){
-        const Entry& e=entries[i];
+        const Form& e=forms[i];
         const U id=prefix|e.local;
         Obj item=g.lookup(id);
-        if(!usable(item)||read<Obj>(item,0)!=g.miscTable||read<U>(item,0x28)!=id||
-           read<U8>(item,0x2e)!=0x28||(read<U>(item,0x20)&0x20)){
-            note("Missing or invalid MISC %08X. Check the companion version.",id);
+        if(!usable(item)||read<U>(item,0x28)!=id||read<U8>(item,0x2e)!=e.type||(read<U>(item,0x20)&0x20)){
+            note("Missing or invalid form %08X. Check the companion version.",id);
             return false;
         }
-        auto mesh=pathOf(item,0xf8,g.miscModel);
-        if(mesh!=e.item){
-            note("MISC %08X mesh mismatch. Expected %s, got '%s'.",id,e.item,mesh.c_str());
+        auto mesh=meshOf(item);
+        if(mesh!=e.path){
+            note("Form %08X mesh mismatch. Expected %s, got '%s'.",id,e.path,mesh.c_str());
             return false;
         }
         temp[i]=item;
@@ -79,16 +99,14 @@ bool bindItems(U prefix) {
     return true;
 }
 bool isBlocked(U id) {return (id>>24)==0&&std::binary_search(std::begin(blocked),std::end(blocked),id);}
-Obj match(U refID,U baseID,const std::string& path) {
+Obj match(U refID,U baseID,U8 type,const std::string& path) {
     if(!rules.accepts(refID,baseID,path))return nullptr;
     bool vanilla=(baseID>>24)==0;
     if(!vanilla&&(!rules.modBases||(baseID>>24)==0xff))return nullptr;
     // Exact base preserves material variants. An unknown mod base with a
     // supported mesh gets the first variant of that mesh in the catalog.
-    for(size_t i=0;i<items.size();++i) {
-        auto& e=entries[i];
-        if((!vanilla||baseID==e.base)&&path==e.path)return items[i];
-    }
+    for(auto& e:entries)
+        if(e.type==type&&(!vanilla||baseID==e.base)&&path==e.path)return items[e.form];
     return nullptr;
 }
 // Normal load-time assignment in 63144 +C68..+C95 retains a strong TESForm
@@ -115,15 +133,17 @@ bool convert(Obj ref,U cellID) {
     auto old=read<Obj>(ref,0x98);
     if(!usable(old))return false;
     const U base=read<U>(old,0x28), flags=read<U>(ref,0x20);
-    if(read<U8>(old,0x2e)!=0x29||read<Obj>(old,0)!=g.staticTable)return false;
+    const U8 type=read<U8>(old,0x2e);
+    if(type!=0x29&&type!=0x2c)return false;
     if((flags&0x820)||(read<U>(old,0x20)&0x20)||isBlocked(id))return false;
-    auto mesh=pathOf(old,0xe8,g.staticModel);
-    auto item=match(id,base,mesh);
+    if(type==0x2c&&read<Obj>(old,0x180))return false; // destructible
+    auto mesh=meshOf(old);
+    auto item=match(id,base,type,mesh);
     if(!item)return false;
     if(!assign(ref,old,item))return false;
     auto count=swaps.fetch_add(1,std::memory_order_relaxed)+1;
     if(rules.debug&&count<=400)
-        note("Assigned ref=%08X STAT=%08X MISC=%08X",id,base,read<U>(item,0x28));
+        note("Assigned ref=%08X %s=%08X %s=%08X",id,type==0x29?"STAT":"MSTT",base,read<U8>(item,0x2e)==0x24?"CONT":"MISC",read<U>(item,0x28));
     return true;
 }
 struct CellLock {
@@ -170,6 +190,7 @@ U onCell(Sink*,const Event* e,Obj source) noexcept {
 }
 constexpr SinkTable sinkTable{&onDestroy,&onCell};
 Sink sink{&sinkTable};
+#include "Containers.inl"
 struct Message {const char* sender; U type,length; void* data;};
 struct Messaging {U version; bool (*subscribe)(U,const char*,void (*)(Message*));};
 void onMessage(Message* message) noexcept {
@@ -184,7 +205,8 @@ void onMessage(Message* message) noexcept {
         }
         listening.store(true,std::memory_order_release);
         g.registerSink(source,&sink);
-        note("Ready. GrabStaticsTest.esm %08X, %zu inventory items, %zu enabled mesh paths, %zu exclusions. Listening for cell attach.",
+        startContainers();
+        note("Ready. GrabStaticsTest.esm %08X, %zu forms, %zu enabled mesh paths, %zu exclusions. Listening for cell attach.",
              prefix,items.size(),rules.allow.size(),std::size(blocked));
     } catch(...){listening.store(false);note("Inactive. Error during SFSE data load.");}
 }
