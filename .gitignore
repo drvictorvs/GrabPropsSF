@@ -19,3 +19,7 @@ obj/
 # Python
 __pycache__/
 *.pyc
+
+# statics
+statics/mod/
+statics/scans/

@@ -25,6 +25,8 @@ Requires [SFSE](https://www.nexusmods.com/starfield/mods/106) and [Address Libra
 
 Add-on props use the add-on's own meshes and only appear if you have it. The item file still needs nothing but Starfield.esm.
 
+Plain statics, such as crates, pallets and lamps that are fixed in the game, are the job of a second plugin in development. See [`statics`](statics/README.md).
+
 Left alone on purpose: explosive and scripted canisters, anything with destruction data, cabinets, toilets and machines with a part fixed in place, ship parts, asteroids, ragdolls and anything bulkier than a large stepladder or sign.
 
 ## Install

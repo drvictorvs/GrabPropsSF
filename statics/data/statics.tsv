@@ -1,0 +1,399 @@
+BaseID	Type	EditorID	Name	Mass	Body	Kind	Item	Container	Mesh
+000058BB	STAT	Crate_Seafood03	Seafood Crate	5	24.5	item	800		setdressing\neon\crate_seafood03.nif
+0000B010	STAT	Office_WhiteBoard_Stand01	Whiteboard on a Stand	6	45	item	801		setdressing\office\whiteboard\office_whiteboard_stand01.nif
+0000B070	STAT	PlanterModVase01	Vase	1	2.8	item	802		setdressing\planters\plantermodvase01.nif
+00019239	STAT	Crate_Seafood02	Seafood Crate	5	21.4	item	803		setdressing\neon\crate_seafood02.nif
+0002C25C	STAT	LampGenie01	Table Lamp	2	8	item	804		setdressing\lodge\lampgenie01.nif
+0002C25E	STAT	ModelApollo11	Apollo 11 Model	0.5	2.3	item	805		setdressing\lodge\model_apollo11.nif
+0002E34D	STAT	Container_LifeJacket02	Life Jacket Container	5	45	box	806	807	setdressing\neon\container_lifejacket02.nif
+0002E854	STAT	MeteoriteCarbonaceousChondrite01	Meteorite	8	27.2	item	808		setdressing\meteorites\meteoritecarbonaceouschondrite01.nif
+0002E855	STAT	MeteoriteDronino01	Meteorite	8	26.6	item	809		setdressing\meteorites\meteoritedronino01.nif
+0002E856	STAT	MeteoriteFluorescentCrystal01	Meteorite	8	22.8	item	80A		setdressing\meteorites\meteoritefluorescentcrystal01.nif
+0002E857	STAT	MeteoriteMillbillillie01	Meteorite	8	23.9	item	80B		setdressing\meteorites\meteoritemillbillillie01.nif
+0002E858	STAT	MeteoriteMoldavite01	Meteorite	8	23.6	item	80C		setdressing\meteorites\meteoritemoldavite01.nif
+0002E859	STAT	MeteoriteNantanSlab01	Meteorite	8	36.1	item	80D		setdressing\meteorites\meteoritenantanslab01.nif
+0002E85A	STAT	MeteoriteOctahedriteGibeon01	Meteorite	8	24.7	item	80E		setdressing\meteorites\meteoriteoctahedritegibeon01.nif
+0002E85B	STAT	MeteoritePallasite01	Meteorite	8	36.8	item	80F		setdressing\meteorites\meteoritepallasite01.nif
+0002E85C	STAT	MeteoriteSphereGibeon01	Meteorite	8	21.4	item	810		setdressing\meteorites\meteoritespheregibeon01.nif
+0002E9E5	STAT	LampDesk01On	Desk Lamp	1	16.4	item	811		setdressing\lights\lampdesk01on.nif
+0002E9E7	STAT	LampDesk01Off	Desk Lamp	1	16.4	item	812		setdressing\lights\lampdesk01off.nif
+0002F442	STAT	AirPurifier01	Air Purifier	6	23.6	item	813		setdressing\airpurifier01.nif
+0002F485	STAT	GeneratorSmall01	Portable Generator	15	45	item	814		setdressing\generatorsmall01.nif
+00031710	STAT	Toaster02Static	Toaster	2	5.3	item	815		setdressing\toaster02.nif
+00031711	STAT	Toaster01Static	Toaster	2	6.4	item	816		setdressing\toaster01.nif
+00031B2A	STAT	NA_AstroGlobe01	Astronomical Globe	5	35.1	item	817		setdressing\newatlantis\na_astroglobe01.nif
+000322E6	STAT	AK_Bag_Produce01_Open_Alt01	Produce Bag	2	13.3	item	818		setdressing\akila\ak_bag_produce01\ak_bag_produce01_open_alt01.nif
+000322E7	STAT	AK_Bag_Produce01_Close_Alt01	Produce Bag	2	12.8	item	819		setdressing\akila\ak_bag_produce01\ak_bag_produce01_close_alt01.nif
+000322EB	STAT	AK_Bag_Produce02_Close_Alt01	Produce Bag	2	12.8	item	81A		setdressing\akila\ak_bag_produce01\ak_bag_produce02_close_alt01.nif
+00032317	STAT	AK_Bag_Produce02_Open_Alt01	Produce Bag	2	13.3	item	81B		setdressing\akila\ak_bag_produce01\ak_bag_produce02_open_alt01.nif
+00032322	STAT	AK_Bag_Produce02_Open	Produce Bag	2	13.3	item	81C		setdressing\akila\ak_bag_produce01\ak_bag_produce02_open.nif
+00032324	STAT	AK_Bag_Produce02_Close	Produce Bag	2	12.8	item	81D		setdressing\akila\ak_bag_produce01\ak_bag_produce02_close.nif
+000377DD	STAT	CelestialGlobe01	Celestial Globe	4	13.4	item	81E		setdressing\lodge\celestialglobe01.nif
+000377DE	STAT	LampTable01	Table Lamp	2	8.3	item	81F		setdressing\lodge\lamptable01.nif
+000377E0	STAT	SextantCase01	Sextant Case	1	2.4	item	820		setdressing\lodge\sextantcase01.nif
+00037800	STAT	AstroGlobe01	Astronomical Globe	5	18.5	item	821		setdressing\lodge\astroglobe01.nif
+00037803	STAT	MagnifyingGlassDesktop01	Desktop Magnifier	0.5	1.3	item	822		setdressing\lodge\magnifyingglassdesktop01.nif
+00037804	STAT	RadioDirectionFinder01	Radio Direction Finder	4	12.1	item	823		setdressing\lodge\radiodirectionfinder01.nif
+00038076	STAT	LampFloor01	Floor Lamp	5	42.6	item	824		setdressing\lodge\lampfloor01.nif
+000380ED	STAT	LampDualDesk01	Desk Lamp	2	11.3	item	825		setdressing\lodge\lampdualdesk01.nif
+000380EE	STAT	ModelVostok01	Vostok 1 Model	0.5	1.3	item	826		setdressing\lodge\modelvostok01.nif
+00039F6D	STAT	ModelShipBeagle01	Model Ship	1	4.5	item	827		setdressing\lodge\modelshipbeagle01.nif
+00039F6E	STAT	ModelShipCalypso01	Model Ship	1	4.3	item	828		setdressing\lodge\modelshipcalypso01.nif
+00039F6F	STAT	ShipsBinnacle01	Ship Binnacle	10	45	item	829		setdressing\lodge\shipsbinnacle01.nif
+00039F75	STAT	ViolinAndStand01	Violin on a Stand	2	8.4	item	82A		setdressing\lodge\violinandstand01.nif
+0003A1E8	STAT	BookGeneric01	Book	0.5	1.2	item	82B		setdressing\lodge\bookgeneric01.nif
+0003EDD3	STAT	LampTable02_On	Table Lamp	2	6.7	item	82C		setdressing\newatlantis\lamptable02.nif
+0004E53D	STAT	PlasticFloat02	Fishing Float	0.5	1.6	item	82D		setdressing\neon\plasticfloat02.nif
+0004F38A	STAT	SpaceShuttleDiscovery01	Space Shuttle Model	0.5	5	item	82E		setdressing\lodge\spaceshuttlediscovery01.nif
+00066319	STAT	Welder01Static	Welder	8	19	item	82F		setdressing\welder\welder01static.nif
+00069845	STAT	LampDesk02On	Desk Lamp	1	22.9	item	830		setdressing\lights\lampdesk02on.nif
+00069846	STAT	LampDesk02Off	Desk Lamp	1	22.9	item	831		setdressing\lights\lampdesk02off.nif
+00069847	STAT	LampDesk03On	Desk Lamp	1	12.9	item	832		setdressing\lights\lampdesk03on.nif
+00069848	STAT	LampDesk03Off	Desk Lamp	1	12.9	item	833		setdressing\lights\lampdesk03off.nif
+0006984C	STAT	LampDesk04On	Desk Lamp	1	12.7	item	834		setdressing\lights\lampdesk04on.nif
+0006984D	STAT	LampDesk04Off	Desk Lamp	1	12.7	item	835		setdressing\lights\lampdesk04off.nif
+0006A241	STAT	Trashbin_01	Trash Bin	6	45	item	836		setdressing\trashbins\trashbin_01.nif
+0006A98A	STAT	FertilizerBarrel_01	Fertilizer Barrel	10	45	item	837		setdressing\container\fertilizerbarrel_01.nif
+0006CC9F	STAT	WasteBarrelDrum_Closed01	Barrel	10	41.8	item	838		setdressing\container\wastebarreldrum_01.nif
+00070374	STAT	MedKit01Static02	Medical Kit	1	2.9	item	839		setdressing\healthpack01static02.nif
+00070375	STAT	MedKit01Static01	Medical Kit	1	3.4	item	83A		setdressing\healthpack01static01.nif
+000713BA	STAT	FireExtinguisherBase01	Fire Extinguisher	1.6	4.3	item	83B		setdressing\fireextinguisher01_static.nif
+00075B11	STAT	Dolly_01	Dolly	4	11.8	item	83C		setdressing\container\dolly_01.nif
+00075B8D	STAT	PalletPlastic01	Plastic Pallet	4	17	item	83D		setdressing\palletplastic01.nif
+00078258	STAT	CrateStackableA_01	Stackable Crate	6	45	box	83E	83F	setdressing\container\cratestackablea_01.nif
+0007825C	STAT	CrateStackableB_01	Stackable Crate	6	45	box	840	841	setdressing\container\cratestackableb_01.nif
+0007881A	STAT	HydroponicSampler_Plant03	Plant Sample	0.2	1	item	842		setdressing\hydroponicsampler\hydroponicsampler_plant03.nif
+0007881C	STAT	HydroponicSampler_Plant01	Plant Sample	0.2	1	item	843		setdressing\hydroponicsampler\hydroponicsampler_plant01.nif
+0007881D	STAT	HydroponicSampler_Plant02	Plant Sample	0.2	1	item	844		setdressing\hydroponicsampler\hydroponicsampler_plant02.nif
+000788BC	STAT	CrateStackableA_03	Stackable Crate	6	45	box	845	846	setdressing\container\cratestackablea_03.nif
+000788BD	STAT	CrateStackableB_03	Stackable Crate	6	45	box	847	848	setdressing\container\cratestackableb_03.nif
+000788C0	STAT	CrateStackableA_02	Stackable Crate	6	45	box	849	84A	setdressing\container\cratestackablea_02.nif
+000788C6	STAT	CrateStackableB_02	Stackable Crate	6	45	box	84B	84C	setdressing\container\cratestackableb_02.nif
+000788CF	STAT	Seed_Accelerator01_Pod01	Seed Pod	0.1		item	84D		setdressing\seed_accelerator01_pod01.nif
+000788D0	STAT	Seed_Accelerator01_Pod02	Seed Pod	0.1		item	84E		setdressing\seed_accelerator01_pod02.nif
+000788D1	STAT	Seed_Accelerator01_Pod03	Seed Pod	0.1		item	84F		setdressing\seed_accelerator01_pod03.nif
+0007D4F7	STAT	Plant_Succulent_LG01	Potted Succulent	1	7.5	item	850		setdressing\office\deskplants\plant_succulent_lg01.nif
+0007D4FA	STAT	Plant_Succulent_LG02	Potted Succulent	1	5.1	item	851		setdressing\office\deskplants\plant_succulent_lg02.nif
+0007D510	STAT	Plant_Succulent_LG03	Potted Succulent	1	3.9	item	852		setdressing\office\deskplants\plant_succulent_lg03.nif
+0007D511	STAT	Plant_Succulent_LG04	Potted Succulent	1	4.2	item	853		setdressing\office\deskplants\plant_succulent_lg04.nif
+0007D512	STAT	Plant_Succulent_LG05	Potted Succulent	1	6.3	item	854		setdressing\office\deskplants\plant_succulent_lg05.nif
+0008F02F	STAT	Crate_WaterBrick02	Stacked Water Containers	8	19.2	item	855		setdressing\crates\crates_waterbricks\crate_waterbrick02.nif
+0008F030	STAT	Crate_WaterBrick01	Water Container	4	9.7	item	856		setdressing\crates\crates_waterbricks\crate_waterbrick01.nif
+0009F557	STAT	RedMile_Mic01	Microphone Stand	2	8.7	item	857		setdressing\redmileprops\redmile_mic01.nif
+000B6783	STAT	Model_DeimosShip01	Model Starship	4	45	item	858		setdressing\model ships\model_deimosship01.nif
+000B6EFB	STAT	Crate_MilitarySupply_Pallet01	Supply Pallet	6	29.6	item	859		setdressing\crates\militarysupplycrate\crate_militarysupply_pallet01.nif
+000C0BC4	STAT	PlasticTarp_Roll01_Alt01	Rolled Tarp	3	11.2	item	85A		setdressing\neon\plastictarp_roll01_alt01.nif
+000CC89D	STAT	Kitchenware_Storagecontainer02_Static	Small Food Container	0.2		item	85B		setdressing\kitchen\storagecontainers\kitchenware_storagecontainer02.nif
+000D65A8	STAT	Exotic_Candle02	Candle	0.2	1	item	85C		setdressing\exotic_clutter\exotic_candle02.nif
+000D65A9	STAT	Exotic_Candle01	Candle	0.2	1	item	85D		setdressing\exotic_clutter\exotic_candle01.nif
+000ED6EF	STAT	PlasticTarp_Roll02_Alt01	Rolled Tarp	3	7.8	item	85E		setdressing\neon\plastictarp_roll02_alt01.nif
+000F2B6B	STAT	FilingStorageBoxYellow_02Static	Yellow Filing Box	1	game	item	85F		setdressing\filingstoragebox\filingstoragebox03static.nif
+000F2B6D	STAT	FilingStorageBoxYellow_01Static	Yellow Filing Box	1	4.2	box	860	861	setdressing\filingstoragebox\filingstoragebox01static.nif
+000F461E	STAT	Skeleton_Human_Skull	Human Skull	0.5		item	862		setdressing\humanbones\skull.nif
+000F6174	STAT	AK_FootLocker01_Static	Foot Locker	5	17.1	box	863	864	setdressing\furniture\foot_locker\ak_footlocker01.nif
+000FA62E	STAT	Crate_MerchGen01D_Nobrand	Merchandise Crate	5	41.4	box	865	866	setdressing\crates\merchcrates\crate_merchgen01d_nobrand.nif
+00108701	STAT	Hydroponics_Storagebin01ClosedFull	Hydroponics Bin	2	game	item	867		setdressing\hydroponics\storage\hydroponics_storagebin01closedfull.nif
+00108703	STAT	Hydroponics_Storagebin02ClosedFull	Hydroponics Bin	2	game	item	868		setdressing\hydroponics\storage\hydroponics_storagebin02closedfull.nif
+0010FA12	STAT	TrashPile_PieceC01	Pile of Trash	2	28.2	item	869		setdressing\neon\trashpile_piecec01.nif
+0010FA14	STAT	TrashPile_PieceC02	Pile of Trash	2	6.2	item	86A		setdressing\neon\trashpile_piecec02.nif
+0010FA16	STAT	TrashPile_PieceC03	Pile of Trash	2	9	item	86B		setdressing\neon\trashpile_piecec03.nif
+0010FA18	STAT	TrashPile_PieceC05	Pile of Trash	2	45	item	86C		setdressing\neon\trashpile_piecec05.nif
+0010FA19	STAT	TrashPile_PieceC04	Pile of Trash	2	20.1	item	86D		setdressing\neon\trashpile_piecec04.nif
+0010FA1D	STAT	TrashPile_PieceA04	Pile of Trash	2	27.3	item	86E		setdressing\neon\trashpile_piecea04.nif
+0010FA1E	STAT	TrashPile_PieceB02	Pile of Trash	2	6.4	item	86F		setdressing\neon\trashpile_pieceb02.nif
+0010FA1F	STAT	TrashPile_PieceB03	Pile of Trash	2	17	item	870		setdressing\neon\trashpile_pieceb03.nif
+0010FA20	STAT	TrashPile_PieceA01	Pile of Trash	2	15.5	item	871		setdressing\neon\trashpile_piecea01.nif
+0010FA21	STAT	TrashPile_PieceA02	Pile of Trash	2	7.4	item	872		setdressing\neon\trashpile_piecea02.nif
+0010FA22	STAT	TrashPile_PieceA03	Pile of Trash	2	11.7	item	873		setdressing\neon\trashpile_piecea03.nif
+0010FA29	STAT	TrashPile_PieceB01	Pile of Trash	2	7	item	874		setdressing\neon\trashpile_pieceb01.nif
+0010FA2B	STAT	TrashPile_PieceB04	Pile of Trash	2	36.2	item	875		setdressing\neon\trashpile_pieceb04.nif
+00112289	STAT	BookStack01	Stack of Books	1.5	3.6	item	876		setdressing\books\bookstack01.nif
+0011228A	STAT	BookStack02	Stack of Books	1.5	3.7	item	877		setdressing\books\bookstack02.nif
+0011228B	STAT	BookStack03	Stack of Books	1.5		item	878		setdressing\books\bookstack03.nif
+0011228C	STAT	BookStack04	Stack of Books	1.5	3.5	item	879		setdressing\books\bookstack04.nif
+0011228D	STAT	BookStack05	Stack of Books	1.5	3.6	item	87A		setdressing\books\bookstack05.nif
+0011228E	STAT	BookStack06	Stack of Books	1.5	4	item	87B		setdressing\books\bookstack06.nif
+0011228F	STAT	BookStack07	Stack of Books	1.5	4	item	87C		setdressing\books\bookstack07.nif
+001129DF	STAT	BioHazardBox01_DecalsAdded	Biohazard Box	2	22.5	box	87D	87E	setdressing\container\biohazardbox01.nif
+0011533C	STAT	TrashLargeContainer02	Large Trash Bin	10	45	item	87F		setdressing\neon\trashlargecontainer02.nif
+001156AD	STAT	AK_Bin_Metal01_Spices	Spice Bin	5	19.9	item	880		setdressing\akila\ak_bin_metal01\ak_bin_metal01_spices.nif
+001156AE	STAT	AK_Bin_Metal01_Fruits	Fruit Bin	5	35.1	item	881		setdressing\akila\ak_bin_metal01\ak_bin_metal01_fruits.nif
+001217C5	STAT	AK_Bug_Zapper_Standing_01	Bug Zapper	2	8.6	item	882		setdressing\akila\ak_bug_zappers\ak_bug_zapper_standing_01.nif
+001217C6	STAT	AK_Bug_Zapper_Hanging_01	Bug Zapper	2	5.4	hung	883		setdressing\akila\ak_bug_zappers\ak_bug_zapper_hanging_01.nif
+00123309	STAT	BathTowels04	Folded Towels	0.5	2.9	item	884		setdressing\bathrooms\bathtowels\bathtowels04.nif
+0012330A	STAT	BathTowels03	Folded Towels	0.5	2.9	item	885		setdressing\bathrooms\bathtowels\bathtowels03.nif
+00124924	STAT	AK_Hanging_String_Lantern_01	Lantern	0.5	3.8	hung	886		setdressing\akila\ak_hanging_lanterns_flags_01\ak_hanging_string_lantern_01.nif
+00125A83	STAT	CardboardBox01	Cardboard Box	1	7.3	box	887	888	setdressing\crates\cardboardboxes\cardboardbox01.nif
+00125A84	STAT	CardboardBox05	Cardboard Box	1	7	box	889	88A	setdressing\crates\cardboardboxes\cardboardbox05.nif
+00125AA3	STAT	CardboardBox03	Cardboard Box	1	6.9	box	88B	88C	setdressing\crates\cardboardboxes\cardboardbox03.nif
+00125AA4	STAT	CardboardBox07	Cardboard Box	1	7.5	box	88D	88E	setdressing\crates\cardboardboxes\cardboardbox07.nif
+00126CE0	STAT	AK_Trash_Can_01	Trash Can	4	31.2	item	88F		setdressing\akila\ak_trash_can_01\ak_trash_can_01.nif
+00126CE7	STAT	AK_Bag_Produce01_Open	Produce Bag	2	13.3	item	890		setdressing\akila\ak_bag_produce01\ak_bag_produce01_open.nif
+00126CE8	STAT	AK_Bag_Produce01_Close	Produce Bag	2	12.8	item	891		setdressing\akila\ak_bag_produce01\ak_bag_produce01_close.nif
+0012B4C0	STAT	PlantPot_PlantCordyline04	Potted Cordyline	4	45	item	892		setdressing\plantpots\plantpot_plantcordyline04.nif
+0012B4C2	STAT	PlantPot_PlantCordyline02	Potted Cordyline	4	37.1	item	893		setdressing\plantpots\plantpot_plantcordyline02.nif
+0012C7AF	STAT	CandleGen_B02	Candle	0.2	1	item	894		setdressing\candles\candlegen_d03.nif
+0012C7D7	STAT	CandleGen_D02	Candle	0.2	1	item	895		setdressing\candles\candlegen_f02.nif
+0012C7D8	STAT	CandleGen_D01	Candle	0.2	1	item	896		setdressing\candles\candlegen_f01.nif
+0012C7D9	STAT	CandleGen_C01	Candle	0.2	1	item	897		setdressing\candles\candlegen_e01.nif
+0012C7DB	STAT	CandleGen_B03	Candle	0.2	1	item	898		setdressing\candles\candlegen_d04.nif
+0012C7DD	STAT	CandleGen_B01	Candle	0.2	1	item	899		setdressing\candles\candlegen_d01.nif
+0012C7DE	STAT	CandleGen_A03	Candle	0.2	1	item	89A		setdressing\candles\candlegen_c04.nif
+0012C7E0	STAT	CandleGen_A02	Candle	0.2	1	item	89B		setdressing\candles\candlegen_c02.nif
+0012C7E1	STAT	CandleGen_A01	Candle	0.2	1	item	89C		setdressing\candles\candlegen_c01.nif
+0012F4B4	STAT	AstroGlobe02	Astronomical Globe	5	31.5	item	89D		setdressing\neon\astroglobe02.nif
+001309F5	STAT	FishnetGround_Ball	Rolled Fishing Net	2	4.8	item	89E		setdressing\neon\fishnetground_ball.nif
+001309F6	STAT	NetBundle01	Net Bundle	3	36.9	item	89F		setdressing\neon\netbundle01.nif
+00131143	STAT	Container_LifeJacket01	Life Jacket Container	5	35.4	box	8A0	8A1	setdressing\neon\container_lifejacket01.nif
+00132A04	STAT	RopeSpool_Large_Full	Large Rope Spool	10	45	item	8A2		setdressing\neon\ropespool_large_full.nif
+00132A05	STAT	RopeSpool_Large_Empty	Empty Rope Spool	5	45	item	8A3		setdressing\neon\ropespool_large_empty.nif
+00132A06	STAT	Rope_Bundle02	Rope Bundle	1	2.5	item	8A4		setdressing\neon\rope_bundle02.nif
+00132A07	STAT	Rope_Bundle01	Rope Bundle	1	2.5	item	8A5		setdressing\neon\rope_bundle01.nif
+00133251	STAT	PlasticTarp01	Plastic Tarp	1	8	item	8A6		setdressing\neon\plastictarp01.nif
+00133252	STAT	PlasticTarp_Roll02	Rolled Tarp	3	7.8	item	8A7		setdressing\neon\plastictarp_roll02.nif
+00133253	STAT	PlasticTarp_Roll01	Rolled Tarp	3	14.2	item	8A8		setdressing\neon\plastictarp_roll01.nif
+00133254	STAT	TrashBag03	Flat Trash Bag	0.5	1.9	item	8A9		setdressing\neon\trashbag03.nif
+00133255	STAT	TrashBag02	Flat Trash Bag	0.5	1.6	item	8AA		setdressing\neon\trashbag02.nif
+00133256	STAT	TrashBag01	Trash Bag	1.5	game	item	8AB		setdressing\neon\trashbag01.nif
+0013335E	STAT	WasteOrganicBarrelDrum_Closed01	Organic Waste Barrel	10	45	item	8AC		setdressing\neon\wasteorganicbarreldrum_closed01.nif
+0013335F	STAT	Crate_Seafood02_Alt01	Seafood Crate	5	22.7	item	8AD		setdressing\neon\crate_seafood02_alt01.nif
+00133360	STAT	Crate_Seafood01	Seafood Crate	5	14.3	item	8AE		setdressing\neon\crate_seafood01.nif
+00133933	STAT	TrashPile07	Pile of Trash	2	41.3	item	8AF		setdressing\neon\trashpile07.nif
+00133936	STAT	PictureFrame_SetC_Frame01	Framed Picture	3	10.6	hung	8B0		setdressing\picture_frames\pictureframe_setc_frame01.nif
+00133937	STAT	PictureFrame_SetB_Frame01	Framed Picture	3	10.6	hung	8B1		setdressing\picture_frames\pictureframe_setb_frame01.nif
+00133938	STAT	PictureFrame_SetA_Frame01	Framed Picture	3	13.5	hung	8B2		setdressing\picture_frames\pictureframe_seta_frame01.nif
+00136FDF	STAT	CoffeeBrewingMachine01	Coffee Machine	4	13.9	item	8B3		setdressing\kitchen\coffeebrewer\coffeebrewingmachine01.nif
+0013704F	STAT	Bootleg_Moonshine_Setup01	Moonshine Still	6	23.1	item	8B4		setdressing\moonshine\bootleg_moonshine_setup01.nif
+00137E44	MSTT	IH_UtilityCart04B	Utility Cart	8	game	cart	8B5	8B6	setdressing\interactivehavok\ih_utilitycart04b.nif
+00137E46	MSTT	IH_UtilityCart03A	Utility Cart	8	game	cart	8B7	8B8	setdressing\interactivehavok\ih_utilitycart03a.nif
+00142EAA	STAT	PaperLantern01_ON	Paper Lantern	0.3	1.2	hung	8B9		setdressing\paperlanterns\paperlantern01_on.nif
+00142EAB	STAT	PaperLantern01_OFF	Paper Lantern	0.3	1.2	hung	8BA		setdressing\paperlanterns\paperlantern01_off.nif
+00143630	STAT	VaruunSnakeStatue02	Snake Statue	10	35.7	item	8BB		setdressing\varuunsnakestatues\varuunsnakestatue02.nif
+00143631	STAT	VaruunSnakeStatue01	Snake Statue	10	45	item	8BC		setdressing\varuunsnakestatues\varuunsnakestatue01.nif
+001462B2	STAT	CrateGeneric_Cloth_A02	Covered Crate	3	16.5	box	8BD	8BE	setdressing\crates\genericcrates\crategeneric_cloth_a02.nif
+0014684E	STAT	DeskTop_Terminal02_off	Desktop Computer	5	21.6	item	8BF		setdressing\terminals\desktop_terminal02_off.nif
+0014684F	STAT	DeskTop_Terminal01_Alt05off	Desktop Computer	5	16.9	item	8C0		setdressing\terminals\desktop_terminal01_alt05off.nif
+00146850	STAT	DeskTop_Terminal01_Alt04off	Desktop Computer	5	19.2	item	8C1		setdressing\terminals\desktop_terminal01_alt04off.nif
+00146851	STAT	DeskTop_Terminal01_Alt03off	Desktop Computer	5	21.3	item	8C2		setdressing\terminals\desktop_terminal01_alt03off.nif
+00146852	STAT	DeskTop_Terminal01_Alt02off	Desktop Computer	5	21.6	item	8C3		setdressing\terminals\desktop_terminal01_alt02off.nif
+00146854	STAT	DeskTop_Terminal01_Alt01on	Desktop Computer	5	21.6	item	8C4		setdressing\terminals\desktop_terminal01_alt01on.nif
+00146A50	STAT	Firepit_Portable01	Portable Fire Pit	6	40.9	item	8C5		setdressing\portablefirepit\firepit_portable01.nif
+0014B871	STAT	LampFloor02_TableLamp01_Off	Table Lamp	2	10.8	item	8C6		setdressing\newatlantis\lampfloor02_tablelamp01_off.nif
+0014B873	STAT	LampTable02_Off	Table Lamp	2	6.7	item	8C7		setdressing\newatlantis\lamptable02_off.nif
+0014B8D7	STAT	FilingStorageBoxWhite_02Static	White Filing Box	1	game	item	8C8		setdressing\filingstoragebox\filingstoragebox03static.nif
+0014B8D8	STAT	FilingStorageBoxBlue_02Static	Blue Filing Box	1	game	item	8C9		setdressing\filingstoragebox\filingstoragebox03static.nif
+0014B8D9	STAT	FilingStorageBoxRed_02Static	Red Filing Box	1	game	item	8CA		setdressing\filingstoragebox\filingstoragebox03static.nif
+0014B8DA	STAT	FilingStorageBoxBrown_02Static	Brown Filing Box	1	game	item	8CB		setdressing\filingstoragebox\filingstoragebox03static.nif
+0014B8DB	STAT	FilingStorageBoxWhite_01Static	White Filing Box	1	4.2	box	8CC	8CD	setdressing\filingstoragebox\filingstoragebox01static.nif
+0014B8DC	STAT	FilingStorageBoxBlue_01Static	Blue Filing Box	1	4.2	box	8CE	8CF	setdressing\filingstoragebox\filingstoragebox01static.nif
+0014B8DD	STAT	FilingStorageBoxRed_01Static	Red Filing Box	1	4.2	box	8D0	8D1	setdressing\filingstoragebox\filingstoragebox01static.nif
+0014B8DE	STAT	FilingStorageBoxBrown_01Static	Brown Filing Box	1	4.2	box	8D2	8D3	setdressing\filingstoragebox\filingstoragebox01static.nif
+0014B8E3	STAT	FilingStorageBoxWhite_Lid01Static	White Filing Box Lid	0.2	game	item	8D4		setdressing\filingstoragebox\filingstorageboxlid01static.nif
+0014B8E5	STAT	FilingStorageBoxBrown_Lid01Static	Brown Filing Box Lid	0.2	game	item	8D5		setdressing\filingstoragebox\filingstorageboxlid01static.nif
+0014B8E6	STAT	FilingStorageBoxBlue_Lid01Static	Blue Filing Box Lid	0.2	game	item	8D6		setdressing\filingstoragebox\filingstorageboxlid01static.nif
+0014C7A6	STAT	DeskTop_Terminal01_Broken07	Broken Desktop Computer	4	9	item	8D7		setdressing\terminals\desktop_terminal_broken_07.nif
+0014C7A7	STAT	DeskTop_Terminal01_Broken06	Broken Desktop Computer	4	20	item	8D8		setdressing\terminals\desktop_terminal_broken_06.nif
+0014C7A8	STAT	DeskTop_Terminal01_Broken04	Broken Desktop Computer	4	11.5	item	8D9		setdressing\terminals\desktop_terminal_broken_04.nif
+0014C7A9	STAT	DeskTop_Terminal01_Broken03	Broken Desktop Computer	4	14.8	item	8DA		setdressing\terminals\desktop_terminal_broken_03.nif
+0014C7AA	STAT	DeskTop_Terminal01_Broken02	Broken Desktop Computer	4	18.3	item	8DB		setdressing\terminals\desktop_terminal_broken_02.nif
+0014C7AC	STAT	DeskTop_Terminal01_Broken05	Broken Desktop Computer	4	24.2	item	8DC		setdressing\terminals\desktop_terminal_broken_05.nif
+0014C7AE	STAT	DeskTop_Terminal01_Broken01	Broken Desktop Computer	4	19.7	item	8DD		setdressing\terminals\desktop_terminal_broken_01.nif
+0014FB49	STAT	DeskTop_Terminal02_on	Desktop Computer	5	21.6	item	8DE		setdressing\terminals\desktop_terminal02_on.nif
+00153018	STAT	Ak_FieldDesk_Close01	Folded Field Desk	10	45	item	8DF		setdressing\akila\ak_fielddesk01\ak_fielddesk_close01.nif
+00161610	STAT	Ak_Wall_Light_Desktop	Desk Light	2	8.6	item	8E0		setdressing\office\ak_wall_light\ak_wall_light_desktop.nif
+00161615	STAT	CementBags_07	Cement Bags	10	23.1	item	8E1		setdressing\cementbags\cementbags_07.nif
+00161616	STAT	CementBags_06	Cement Bags	10	26.3	item	8E2		setdressing\cementbags\cementbags_06.nif
+00161617	STAT	CementBags_05	Cement Bags	10	26.2	item	8E3		setdressing\cementbags\cementbags_05.nif
+00161618	STAT	CementBags_04	Cement Bags	10	26.3	item	8E4		setdressing\cementbags\cementbags_04.nif
+00161619	STAT	CementBags_03	Cement Bags	10	26.4	item	8E5		setdressing\cementbags\cementbags_03.nif
+0016161A	STAT	CementBags_02	Cement Bags	10	26.2	item	8E6		setdressing\cementbags\cementbags_02.nif
+0016161B	STAT	CementBags_01	Cement Bags	10	27.3	item	8E7		setdressing\cementbags\cementbags_01.nif
+0016EC3F	STAT	CandleGen_A01Lit	Candle	0.2	1	item	8E8		setdressing\candles\candlegen_c01_lit.nif
+0018BBC2	STAT	BookOmega01	Book	0.5	1.1	item	8E9		setdressing\lodge\bookomega01.nif
+0018CBFE	STAT	BookMedium01	Book	0.5		item	8EA		setdressing\books\bookmedium01.nif
+0018CBFF	STAT	BookLarge01	Book	0.5		item	8EB		setdressing\books\booklarge01.nif
+0018CC00	STAT	BookSmall01	Book	0.5		item	8EC		setdressing\books\booksmall01.nif
+00191236	STAT	Dartboard02	Dartboard	2	5.1	hung	8ED		setdressing\dartboard\dartboard02.nif
+0019A6A6	STAT	NotebookShelf01	Row of Notebooks	2	9.5	item	8EE		setdressing\notebooks\notebookshelf01.nif
+0019A72D	STAT	DrinkMachine_Tabletop01	Tabletop Drink Machine	10	43.8	item	8EF		setdressing\drinkmachine_tabletop\drinkmachine_tabletop01.nif
+0019B203	STAT	Dartboard01	Dartboard	2	5.1	hung	8F0		setdressing\dartboard\dartboard01.nif
+0019B885	STAT	MedicalGenCart02_Tray_Static	Medical Cart Tray	0.4	game	item	8F1		setdressing\medical\medicalgencart02\medicalgencart02_tray_static.nif
+0019B886	STAT	MedicalGenCart02_Bin02_Static	Medical Cart Bin	0.8	game	item	8F2		setdressing\medical\medicalgencart02\medicalgencart02_bin02_static.nif
+0019B887	STAT	MedicalGenCart02_Bin01_Static	Medical Cart Bin	0.8	game	item	8F3		setdressing\medical\medicalgencart02\medicalgencart02_bin01_static.nif
+0019C6FB	STAT	Blanket09	Blanket	1	4.6	item	8F4		setdressing\blankets\blanket09.nif
+0019C6FC	STAT	Blanket08	Blanket	1	9.5	item	8F5		setdressing\blankets\blanket08.nif
+0019D3E5	STAT	Blanket07	Blanket	1	11	item	8F6		setdressing\blankets\blanket07.nif
+0019D3E6	STAT	Blanket06	Blanket	1	8.4	item	8F7		setdressing\blankets\blanket06.nif
+0019D3EF	STAT	Blanket05	Blanket	1	16	item	8F8		setdressing\blankets\blanket05.nif
+0019D3F2	STAT	Blanket03	Blanket	1	10.1	item	8F9		setdressing\blankets\blanket03.nif
+0019D3F3	STAT	Blanket02	Blanket	1	8.3	item	8FA		setdressing\blankets\blanket02.nif
+0019D3F4	STAT	Blanket04	Blanket	1	9	item	8FB		setdressing\blankets\blanket04.nif
+0019D3F8	STAT	Blanket01	Blanket	1	13.4	item	8FC		setdressing\blankets\blanket01.nif
+001A95D9	STAT	CardboardBox_Stacked03Alt01	Stack of Cardboard	2	15.7	item	8FD		setdressing\crates\cardboardboxes\cardboardbox_stacked03alt01.nif
+001A95DA	STAT	CardboardBox_Stacked02Alt02	Stack of Cardboard	2	5.3	item	8FE		setdressing\crates\cardboardboxes\cardboardbox_stacked02alt02.nif
+001A95DB	STAT	CardboardBox_Stacked02Alt01	Stack of Cardboard	2	6.8	item	8FF		setdressing\crates\cardboardboxes\cardboardbox_stacked02alt01.nif
+001A95DC	STAT	CardboardBox_Stacked03Alt02	Stack of Cardboard	2	10.1	item	900		setdressing\crates\cardboardboxes\cardboardbox_stacked03alt02.nif
+001ACE0F	STAT	ChemKit01Static02	Chemistry Kit	1	2.9	item	901		setdressing\medkit02static02.nif
+001ACE10	STAT	ChemKit01Static01	Chemistry Kit	1	3.4	item	902		setdressing\medkit02static01.nif
+001C1172	STAT	CardboardBox_Stacked03	Stack of Cardboard	2	20.2	item	903		setdressing\crates\cardboardboxes\cardboardbox_stacked03.nif
+001C1173	STAT	CardboardBox_Stacked02	Stack of Cardboard	2	9.6	item	904		setdressing\crates\cardboardboxes\cardboardbox_stacked02.nif
+001C15F7	STAT	Wheelchair01	Wheelchair	8	45	item	905		setdressing\wheelchair\wheelchair01.nif
+001C3348	STAT	BathTowels01	Folded Towels	0.5	1.9	item	906		setdressing\bathrooms\bathtowels\bathtowels01.nif
+001C3349	STAT	BathTowels02	Folded Towels	0.5	1.9	item	907		setdressing\bathrooms\bathtowels\bathtowels02.nif
+001C36A1	STAT	UtilityCart04B	Utility Cart	8	game	cart	908	909	setdressing\utilitycarts\utility_cart04b.nif
+001C3D0F	STAT	UtilityCart03B	Utility Cart	8	game	cart	90A	90B	setdressing\utilitycarts\utilitycart03b.nif
+001C3D10	STAT	UtilityCart03A	Utility Cart	8	game	cart	90C	90D	setdressing\utilitycarts\utilitycart03a.nif
+001C49D5	STAT	LampFloor02_TableLamp01_On	Table Lamp	2	10.8	item	90E		setdressing\newatlantis\lampfloor02_tablelamp01.nif
+001C97BF	STAT	MetalSheet_Small01	Metal Sheets	3	6.5	item	90F		setdressing\industrial\metalsheets\metalsheet_small01.nif
+001D7BBF	STAT	DeskTop_Terminal01_Keyboard02	Desktop Computer	5	31	item	910		setdressing\terminals\desktop_terminal01_keyboard02.nif
+001E4FC1	STAT	Crate_MerchGen01B	Merchandise Crate	5	game	box	911	912	setdressing\crates\merchcrates\crate_merchgen01b.nif
+001E4FC2	STAT	Crate_MerchGen01A	Merchandise Crate	5	game	box	913	914	setdressing\crates\merchcrates\crate_merchgen01a.nif
+001E4FC3	STAT	Crate_MerchGen01C	Folding Crate	5	game	box	915	916	setdressing\crates\merchcrates\crate_foldablegen01.nif
+001E7C32	STAT	PortableLightPole04	Portable Light Pole	3	6.5	item	917		setdressing\portablelightpoles\portablelightpole04.nif
+001E7C33	STAT	PortableLightPole03	Portable Light Pole	3	9.3	item	918		setdressing\portablelightpoles\portablelightpole03.nif
+001E7C34	STAT	PortableLightPole02	Portable Light Pole	3	8.3	item	919		setdressing\portablelightpoles\portablelightpole02.nif
+001E7C36	STAT	PortableLightPole01	Portable Light Pole	3	7.4	item	91A		setdressing\portablelightpoles\portablelightpole01.nif
+001E8CDE	STAT	StackOfPaperWork01	Stack of Paperwork	0.5	3.1	item	91B		setdressing\office\stackofpaperwork\stackofpaperwork01.nif
+001E8CDF	STAT	StackOfPaperWork03	Stack of Paperwork	0.5	2.9	item	91C		setdressing\office\stackofpaperwork\stackofpaperwork03.nif
+001EEEC7	STAT	Podium01	Podium	10	35	item	91D		setdressing\podium\podium01.nif
+001F3EA4	STAT	GenDebrisChunkPipe01	Scrap Pipe	5	17.5	item	91E		setdressing\debris\piles\gendebrischunkpipe01.nif
+001F3EA5	STAT	GenDebrisChunkPanel03	Scrap Panel	6	34.2	item	91F		setdressing\debris\piles\gendebrischunkpanel03.nif
+001F3EA7	STAT	GenDebrisChunkPanel01	Scrap Panel	6	41.7	item	920		setdressing\debris\piles\gendebrischunkpanel01.nif
+001F65E2	STAT	Diagnosticmachine02	Diagnostic Machine	10	45	item	921		setdressing\diagnosticmachine\diagnosticmachine02.nif
+001FC879	STAT	LampDeskGen02_Off	Desk Lamp	1		item	922		setdressing\lighting\lampdeskgen\lampdeskgen02_off.nif
+001FC87B	STAT	LampDeskGen02_On	Desk Lamp	1		item	923		setdressing\lighting\lampdeskgen\lampdeskgen02_on.nif
+001FC87D	STAT	LampDeskGen01_On	Desk Lamp	1		item	924		setdressing\lighting\lampdeskgen\lampdeskgen01_on.nif
+00200A96	STAT	Kitchenware_Dishtowels_04	Dish Towel	0.2	1	item	925		setdressing\kitchenware_dishtowels\kitchenware_dishtowels_04.nif
+00200A97	STAT	Kitchenware_Dishtowels_03	Dish Towel	0.2	1	item	926		setdressing\kitchenware_dishtowels\kitchenware_dishtowels_03.nif
+00200A98	STAT	Kitchenware_Dishtowels_02	Dish Towel	0.2	1	item	927		setdressing\kitchenware_dishtowels\kitchenware_dishtowels_02.nif
+00200A99	STAT	Kitchenware_Dishtowels_01	Dish Towel	0.2	1	item	928		setdressing\kitchenware_dishtowels\kitchenware_dishtowels_01.nif
+002024A5	STAT	Cart_02_Standing01_Static	Hand Truck	5	game	item	929		setdressing\cart_02\cart_02_standing01_static.nif
+0020EC67	STAT	PictureFrame_SetE_05	Framed Picture	3	7	hung	92A		setdressing\picture_frames\pictureframe_sete_05.nif
+0020EC68	STAT	PictureFrame_SetE_04	Framed Picture	3	7.2	hung	92B		setdressing\picture_frames\pictureframe_sete_04.nif
+0020EC69	STAT	PictureFrame_SetE_03	Framed Picture	3	7.4	hung	92C		setdressing\picture_frames\pictureframe_sete_03.nif
+0020EC6A	STAT	PictureFrame_SetE_02	Framed Picture	3	7.2	hung	92D		setdressing\picture_frames\pictureframe_sete_02.nif
+0020EC6B	STAT	PictureFrame_SetE_01	Framed Picture	3	7	hung	92E		setdressing\picture_frames\pictureframe_sete_01.nif
+0020EC6C	STAT	PictureFrame_SetD_03	Framed Picture	3	8.3	hung	92F		setdressing\picture_frames\pictureframe_setd_03.nif
+0020EC6D	STAT	PictureFrame_SetD_02	Framed Picture	3	8.3	hung	930		setdressing\picture_frames\pictureframe_setd_02.nif
+0020EC6E	STAT	PictureFrame_SetD_01	Framed Picture	3	8.3	hung	931		setdressing\picture_frames\pictureframe_setd_01.nif
+0020EC6F	STAT	PictureFrame_SetC_01	Framed Picture	3	10.2	hung	932		setdressing\picture_frames\pictureframe_setc_01.nif
+0020EC70	STAT	PictureFrame_SetB_01	Framed Picture	3	10.2	hung	933		setdressing\picture_frames\pictureframe_setb_01.nif
+0020EC71	STAT	PictureFrame_SetA_01	Framed Picture	3	13	hung	934		setdressing\picture_frames\pictureframe_seta_01.nif
+0021191D	STAT	Picture_Frame_03	Framed Picture	3	6.8	hung	935		setdressing\picture_frames\picture_frame_03.nif
+0021191E	STAT	Picture_Frame_02	Framed Picture	3	6.7	hung	936		setdressing\picture_frames\picture_frame_02.nif
+0021191F	STAT	Picture_Frame_01	Framed Picture	3	6.4	hung	937		setdressing\picture_frames\picture_frame_01.nif
+0021F323	STAT	HangingTowels03	Hanging Towel	0.3	2	hung	938		setdressing\privatelivingquarters\towelrack\hangingtowels03.nif
+0021F324	STAT	HangingTowels02	Hanging Towel	0.3	1.1	hung	939		setdressing\privatelivingquarters\towelrack\hangingtowels02.nif
+0021F325	STAT	HangingTowels01	Hanging Towel	0.3	1	hung	93A		setdressing\privatelivingquarters\towelrack\hangingtowels01.nif
+00221961	STAT	DeskTop_Terminal01	Desktop Computer	5	26.2	item	93B		setdressing\terminals\desktop_terminal01.nif
+00235430	STAT	Stand_alone_terminal_01	Desktop Terminal	4	16.2	item	93C		setdressing\newatlantis\mastinterior\na_monitors\na_monitorpc01.nif
+0023753C	STAT	CrateGeneric_A02	Storage Crate	3	19.6	box	93D	93E	setdressing\crates\genericcrates\crategeneric_a02.nif
+0023753D	STAT	CrateGeneric_A01	Storage Crate	3	19	box	93F	940	setdressing\crates\genericcrates\crategeneric_a01.nif
+0023753E	STAT	BioHazardBox01	Biohazard Box	2	22.5	box	941	942	setdressing\container\biohazardbox01.nif
+0023753F	STAT	CrateGeneric_Cloth_A01	Covered Crate	3	13.6	box	943	944	setdressing\crates\genericcrates\crategeneric_cloth_a01.nif
+00237540	STAT	StorageBinA_04	Storage Bin	1	game	box	945	946	setdressing\container\storagebina_04.nif
+00237541	STAT	StorageBinA_03	Storage Bin	1	game	box	947	948	setdressing\container\storagebina_03.nif
+00237542	STAT	StorageBinA_02	Storage Bin	1	game	box	949	94A	setdressing\container\storagebina_02.nif
+00237543	STAT	StorageBinA_01	Storage Bin	1	8	box	94B	94C	setdressing\container\storagebina_01.nif
+00237544	STAT	CrateGeneric_A03	Storage Crate	3	13.5	box	94D	94E	setdressing\crates\genericcrates\crategeneric_a03.nif
+00237545	STAT	xSC_FilingStorageBox01	Filing Box	1	4.2	box	94F	950	setdressing\filingstoragebox\filingstoragebox01static.nif
+00237546	STAT	xSC_FilingStorageBox03	Filing Box	1	game	item	951		setdressing\filingstoragebox\filingstoragebox03static.nif
+00237554	STAT	Trashbin01	Trash Bin	6	32.9	item	952		setdressing\trashbin01.nif
+0024A9EE	STAT	Crate_Seafood02_Alt02	Seafood Crate	5	21.4	item	953		setdressing\neon\crate_seafood02_alt02.nif
+0024A9EF	STAT	Crate_Seafood02_Alt03	Seafood Crate	5	21.4	item	954		setdressing\neon\crate_seafood02_alt03.nif
+002514F0	STAT	FoundJunk06_STATIC	Salvaged Computer	4	game	item	955		setdressing\found\foundjunk06_static.nif
+002514F1	STAT	FoundJunk06b_STATIC	Salvaged Computer	4	game	item	956		setdressing\found\foundjunk06b_static.nif
+002514F3	STAT	FoundJunk05_STATIC	Salvaged Pouch	0.5	2	item	957		setdressing\found\foundjunk05_static.nif
+002514F9	STAT	FoundJunk04_STATIC	Salvaged Drawer	1.5	game	item	958		setdressing\found\foundjunk04_static.nif
+002514FB	STAT	FoundJunk03_STATIC	Salvaged Cushion	0.5	game	item	959		setdressing\found\foundjunk03_static.nif
+00251501	STAT	FoundJunk02_STATIC	Salvaged Cushion	0.5	game	item	95A		setdressing\found\foundjunk02_static.nif
+00251505	STAT	FoundJunk01_STATIC	Salvaged Cushion	0.5	game	item	95B		setdressing\found\foundjunk01_static.nif
+00252198	STAT	HydroponicSampler_Plant01a	Plant Sample	0.2	1	item	95C		setdressing\hydroponicsampler\hydroponicsampler_plant01a.nif
+00252199	STAT	HydroponicSampler_Plant02a	Plant Sample	0.2	1	item	95D		setdressing\hydroponicsampler\hydroponicsampler_plant02a.nif
+00255603	STAT	SpacePouch_XLg01	Large Cargo Pouch	4	27.9	item	95E		setdressing\spacepouches\spacepouch_xlg01.nif
+00255604	STAT	SpacePouch_Lg01	Large Cargo Pouch	4	19.2	item	95F		setdressing\spacepouches\spacepouch_lg01.nif
+00255606	STAT	SpacePouch_Lg02	Large Cargo Pouch	4	16.9	item	960		setdressing\spacepouches\spacepouch_lg02.nif
+00255609	STAT	SpacePouch_Med01	Cargo Pouch	2	9.3	item	961		setdressing\spacepouches\spacepouch_med01.nif
+0025560A	STAT	SpacePouch_Med02	Cargo Pouch	2	9.7	item	962		setdressing\spacepouches\spacepouch_med02.nif
+0025560C	STAT	SpacePouch_Sm01	Small Cargo Pouch	1	3.8	item	963		setdressing\spacepouches\spacepouch_sm01.nif
+0025560E	STAT	SpacePouch_Sm02	Small Cargo Pouch	1	3.9	item	964		setdressing\spacepouches\spacepouch_sm02.nif
+00255612	STAT	SpacePouch_Sm03	Small Cargo Pouch	1	3.9	item	965		setdressing\spacepouches\spacepouch_sm03.nif
+00255614	STAT	SpacePouch_Sm04	Small Cargo Pouch	1	4	item	966		setdressing\spacepouches\spacepouch_sm04.nif
+0025585F	STAT	StorageBinB_01	Long Storage Bin	2	25.2	box	967	968	setdressing\container\storagebinb_01.nif
+00256B0B	STAT	CoffeeToGoCupEmpty01Static	Empty Coffee Cup	0.05	1	item	969		setdressing\coffeetogo\coffeetogocupempty01static.nif
+00257E67	STAT	MobileTerminal_01	Mobile Terminal	10	45	item	96A		setdressing\terminals\mobileterminal_01.nif
+00260E20	STAT	MedicalIVStand01Static	IV Stand	3	45	item	96B		setdressing\medical\ivstand\medicalivstand01static.nif
+00260E26	STAT	MedicalPatientMonitorStand01Static	Patient Monitor Stand	5	game	item	96C		setdressing\medical\medicalpatientmonitor\medicalpatientmonitorstand01static.nif
+00261379	STAT	MedicalPatientMonitorDesk01Static	Desktop Patient Monitor	3	game	item	96D		setdressing\medical\medicalpatientmonitor\medicalpatientmonitordesk01static.nif
+0026137D	STAT	MedicalPatientMonitor01Static	Patient Monitor	7	game	item	96E		setdressing\medical\medicalpatientmonitor\medicalpatientmonitor01static.nif
+002632B2	STAT	GenFootStool01bStatic	Footstool	2	14.2	item	96F		setdressing\generic\footstool\genfootstool01bstatic.nif
+002632B5	STAT	GenFootStool01Static	Footstool	2	5.5	item	970		setdressing\generic\footstool\genfootstool01static.nif
+00263444	STAT	Watercooler01	Water Cooler	10	45	item	971		setdressing\watercooler\watercooler01.nif
+0026D93B	STAT	Bodybag02	Body Bag	10	45	item	972		setdressing\bodybags\bodybag02.nif
+0026D945	STAT	Bodybag01	Body Bag	10	45	item	973		setdressing\bodybags\bodybag01.nif
+0027D679	STAT	BathIndToiletpaperRoll01	Toilet Paper Holder	0.5	2	hung	974		setdressing\bathrooms\bath_ind_toiletpaperroll01.nif
+0028B10C	STAT	CoffeeMachineLarge01_White	Large Coffee Machine	10	45	item	975		setdressing\neon\coffeemachinelarge01.nif
+0028B258	STAT	BlendDrinkCrate01	Drink Crate	3	10.3	box	976	977	setdressing\neon\blenddrinkcrate01.nif
+0028B381	STAT	TrashbinIndustrial01	Trash Bin	6	37.2	item	978		setdressing\neon\trashbinindustrial01.nif
+002A09C6	STAT	StepLadderSmall_Standing01Static	Stepladder	3	26.1	item	979		setdressing\stepladders\stepladdersmall_standing01static.nif
+002A09C7	STAT	StepLadderSmall_Folded01Static	Folded Stepladder	3	13.2	item	97A		setdressing\stepladders\stepladdersmall_folded01static.nif
+002A09CC	STAT	Diagnosticmachine01	Diagnostic Machine	10	45	item	97B		setdressing\diagnosticmachine\diagnosticmachine01.nif
+002A0E38	STAT	FilingStorageBoxBlack_01Static	Filing Box	1	4.2	box	97C	97D	setdressing\filingstoragebox\filingstoragebox01static.nif
+002A0E39	STAT	FilingStorageBoxBlack_Lid01Static	Filing Box Lid	0.2	game	item	97E		setdressing\filingstoragebox\filingstorageboxlid01static.nif
+002A0E3A	STAT	FilingStorageBoxBlack_02Static	Filing Box	1	game	item	97F		setdressing\filingstoragebox\filingstoragebox03static.nif
+002A3231	STAT	FloodLamp_HandheldOff01	Handheld Flood Lamp	0.6	game	item	980		setdressing\floodlamps\floodlamp_handheldoff01.nif
+002A3232	STAT	FloodLamp_HandheldOn01	Handheld Flood Lamp	0.6	game	item	981		setdressing\floodlamps\floodlamp_handheldon01.nif
+002A323A	STAT	FloodLamp_Small_Off01	Small Flood Lamp	2	5.7	item	982		setdressing\floodlamps\floodlamp_small_off01.nif
+002A323C	STAT	FloodLamp_Small_On01	Small Flood Lamp	2	5.7	item	983		setdressing\floodlamps\floodlamp_small_on01.nif
+002A3247	STAT	FloodLamp_TripodFull02_On01	Tripod Flood Lamp	6	45	item	984		setdressing\floodlamps\floodlamp_tripodfull02_on01.nif
+002A3248	STAT	FloodLamp_TripodFull02_Off01	Tripod Flood Lamp	6	45	item	985		setdressing\floodlamps\floodlamp_tripodfull02_off01.nif
+002A3249	STAT	FloodLamp_TripodFull01_On01	Tripod Flood Lamp	6	42.8	item	986		setdressing\floodlamps\floodlamp_tripodfull01_on01.nif
+002A324A	STAT	FloodLamp_TripodFull01_Off01	Tripod Flood Lamp	6	42.8	item	987		setdressing\floodlamps\floodlamp_tripodfull01_off01.nif
+002AC95B	STAT	Sawhorse01_static	Sawhorse	3	45	item	988		setdressing\sawhorse\sawhorse01.nif
+002B1838	STAT	LampDeskGen01_Off	Desk Lamp	1		item	989		setdressing\lighting\lampdeskgen\lampdeskgen01_off.nif
+002B183A	STAT	HeaterStanding01	Standing Heater	5	19	item	98A		setdressing\heater\heaterstanding01.nif
+002B18A8	STAT	Deskfan01Static	Desk Fan	1.5	4.6	item	98B		setdressing\office\deskfan\deskfan01static.nif
+002B18A9	STAT	Deskfan02	Desk Fan	1.5	7	item	98C		setdressing\office\deskfan\deskfan02.nif
+002B18AE	STAT	BedCovers_Roll01	Rolled Bedding	1.5	14.2	item	98D		setdressing\bedcovers\bedcovers_roll01.nif
+002B18C6	STAT	Hangingpouch04	Hanging Pouch	0.5	1.4	hung	98E		setdressing\privatelivingquarters\hangingpouches\hangingpouch04.nif
+002B198A	STAT	Hangingpouch03	Hanging Pouch	0.5	1.1	hung	98F		setdressing\privatelivingquarters\hangingpouches\hangingpouch03.nif
+002B198E	STAT	Hangingpouch02	Hanging Pouch	0.5	1.3	hung	990		setdressing\privatelivingquarters\hangingpouches\hangingpouch02.nif
+002B1994	STAT	Hangingpouch01	Hanging Pouch	0.5	1.7	hung	991		setdressing\privatelivingquarters\hangingpouches\hangingpouch01.nif
+002B653D	STAT	LaundryHamper01Static	Laundry Hamper	2	17.5	item	992		setdressing\laundry\laundryhamper\laundryhamper01static.nif
+002C782E	STAT	CrateStackableD_00Pallet_01	Crate Pallet	5	27	item	993		setdressing\container\cratestackabled_pallet_01.nif
+002C782F	STAT	CrateStackableC_00Pallet_01	Crate Pallet	5	23.5	item	994		setdressing\container\cratestackablec_pallet_01.nif
+002C7830	STAT	CrateStackableA_00Pallet_01	Crate Pallet	5	16.6	item	995		setdressing\container\cratestackablea_pallet_01.nif
+002C7981	STAT	CrateStackableB_00Pallet_01	Crate Pallet	5	20.1	item	996		setdressing\container\cratestackableb_pallet_01.nif
+002D19B3	STAT	PosterFancy_Abstract2x1_01	Framed Picture	3	11.1	hung	997		setdressing\posters\posterfancy_abstract2x1_01.nif
+002D9A0B	STAT	StackOfPaperWork02	Stack of Paperwork	0.5	3	item	998		setdressing\office\stackofpaperwork\stackofpaperwork02.nif
+002DC216	STAT	DeskTop_ConferencePhone_01	Conference Phone	0.5		item	999		setdressing\terminals\desktop_conferencephone_01.nif
+002E6341	STAT	AK_Bag_Produce01_Empty	Empty Produce Bag	0.2	1.2	item	99A		setdressing\akila\ak_bag_produce01\ak_bag_produce01_empty.nif
+002E634B	STAT	Clothing_Ground_Jeans_01	Jeans	0.5	3	item	99B		setdressing\clothing\clothing_ground_jeans_01.nif
+002E634F	STAT	Clothing_Ground_TopLongSleeve_01	Long-Sleeved Shirt	0.3	3.8	item	99C		setdressing\clothing\clothing_ground_toplongsleeve_01.nif
+002E8E59	STAT	PaintingFancy_1x1_01	Framed Picture	3	9.1	hung	99D		setdressing\posters\paintingfancy_1x1_01.nif
+002E8E5E	STAT	PaintingFancy_3x4_01	Framed Picture	3	8.9	hung	99E		setdressing\posters\paintingfancy_3x4_01.nif
+002FF1C7	STAT	PictureFrame_Fancy_02	Framed Picture	3	15.2	hung	99F		setdressing\picture_frames\pictureframe_fancy_02.nif
+002FF1C8	STAT	PictureFrame_Fancy_03	Framed Picture	3	13.9	hung	9A0		setdressing\picture_frames\pictureframe_fancy_03.nif
+002FF1C9	STAT	PictureFrame_Fancy_04	Framed Picture	3	26.6	hung	9A1		setdressing\picture_frames\pictureframe_fancy_04.nif
+002FF1CA	STAT	PictureFrame_Fancy_05	Framed Picture	3	15.2	hung	9A2		setdressing\picture_frames\pictureframe_fancy_05.nif
+002FF1CC	STAT	PictureFrame_Fancy_01	Framed Picture	3	12	hung	9A3		setdressing\picture_frames\pictureframe_fancy_01.nif
+00341264	STAT	FishCorpseSmall03	Dead Fish	3	15.1	item	9A4		setdressing\neon\fishcorpsesmall03.nif
+00341281	STAT	FishCorpseSmall01	Dead Fish	3	11.1	item	9A5		setdressing\neon\fishcorpsesmall01.nif
+0034128C	STAT	FishCorpseSmall02	Dead Fish	3	9.3	item	9A6		setdressing\neon\fishcorpsesmall02.nif
+003500F0	STAT	Crate_MerchGen01B_Nobrand	Merchandise Crate	5	game	box	9A7	9A8	setdressing\crates\merchcrates\crate_merchgen01b_nobrand.nif
+003500F1	STAT	Crate_MerchGen01C_Nobrand	Merchandise Crate	5	game	box	9A9	9AA	setdressing\crates\merchcrates\crate_merchgen01c_nobrand.nif
+003500F3	STAT	Crate_MerchGen01A_Nobrand	Merchandise Crate	5	game	box	9AB	9AC	setdressing\crates\merchcrates\crate_merchgen01a_nobrand.nif
+00354B27	STAT	Stand_alone_terminal_On	Desktop Terminal	4	16.2	item	9AD		setdressing\newatlantis\mastinterior\na_monitors\na_monitorpc01.nif
+003640B9	STAT	CoffeeMachineLarge01_Red	Large Coffee Machine	10	45	item	9AE		setdressing\neon\coffeemachinelarge01.nif
+003640BA	STAT	CoffeeMachineLarge01_Green	Large Coffee Machine	10	45	item	9AF		setdressing\neon\coffeemachinelarge01.nif
+003640BB	STAT	CoffeeMachineLarge01_Orange	Large Coffee Machine	10	45	item	9B0		setdressing\neon\coffeemachinelarge01.nif
+0037379C	STAT	VaruunSnakeStatue03	Snake Statue	10	45	item	9B1		setdressing\varuunsnakestatues\varuunsnakestatue03.nif
+003979B6	STAT	Caution_Cone02Static	Caution Cone	1	game	item	9B2		setdressing\caution\caution_cone02static.nif
+003979B7	STAT	Caution_Cone01Static	Caution Cone	1	game	item	9B3		setdressing\caution\caution_cone01static.nif
+003C7D60	STAT	DesktopPC_Keyboard01	Keyboard	0.5	1.2	item	9B4		setdressing\office\desktoppc_sitting01\desktoppc_keyboard01.nif
+003E9707	STAT	CandleGen_A02Lit	Candle	0.2	1	item	9B5		setdressing\candles\candlegen_c02_lit.nif
+003E9708	STAT	CandleGen_A03Lit	Candle	0.2	1	item	9B6		setdressing\candles\candlegen_c04_lit.nif
+003E9709	STAT	CandleGen_B01Lit	Candle	0.2	1	item	9B7		setdressing\candles\candlegen_d01_lit.nif
+003E970A	STAT	CandleGen_B02Lit	Candle	0.2	1	item	9B8		setdressing\candles\candlegen_d03_lit.nif
+003E970B	STAT	CandleGen_B03Lit	Candle	0.2	1	item	9B9		setdressing\candles\candlegen_d04_lit.nif
+003E970C	STAT	CandleGen_D02Lit	Candle	0.2	1	item	9BA		setdressing\candles\candlegen_f02.nif
