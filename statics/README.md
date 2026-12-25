@@ -1,6 +1,6 @@
 # Grab Statics SF (in development)
 
-A separate plugin that runs beside Grab Props SF. Most set dressing in Starfield is a plain static (STAT) with fixed collision, so Grab Props SF can't reach it. This one makes 398 kinds of static loose, about 135,000 placements in the base game: crates, storage bins, pallets, cargo pouches, cardboard and filing boxes, lamps, books, pictures, utility carts and more. `data/statics.tsv` has the full list.
+A separate plugin that runs beside Grab Props SF. Most set dressing in Starfield is a plain static (STAT) with fixed collision, so Grab Props SF can't reach it. This one makes 398 kinds of static loose, about 106,000 placements in the base game after exclusions: crates, storage bins, pallets, cargo pouches, cardboard and filing boxes, lamps, books, pictures, utility carts and more. `data/statics.tsv` has the full list.
 
 Status: 0.1.0. A test with 12 kinds of object in the Lodge worked in game. The full list and the containers are only tested offline so far.
 
