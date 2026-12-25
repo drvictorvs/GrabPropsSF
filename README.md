@@ -89,7 +89,7 @@ The log is `Documents/My Games/Starfield/SFSE/GrabPropsSF.log`. A good start end
 
 You need Python 3.10 or newer, the game, and loose files enabled in `StarfieldCustom.ini`. From a copy of this repository:
 
-1. `python tools/scan_props.py <game folder>` and `python tools/scan_meshes.py <game folder> <Mod Organizer folder>`. Move both zips into a folder named `scans`.
+1. `python tools/scan_props.py <game folder>` and `python tools/scan_meshes.py <game folder>`. Move both zips into a folder named `scans`.
 2. `python tools/meshes.py` writes 363 meshes to `dist/Data/meshes/grabpropssf`. Copy that `meshes` folder into the installed mod.
 3. `python tests/check_meshes.py` compares every mesh with its source.
 

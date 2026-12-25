@@ -3,14 +3,15 @@
 Copies the records, meshes and placements of static props (set dressing, items, furniture).
 Writes ONE file next to this script: GrabPropsSF-meshes.zip. Nothing in the game or mod folders is changed.
 
-Usage: python scan_meshes.py <game folder> <MO2 base folder>
+Usage: python scan_meshes.py <game folder> [MO2 base folder]
 """
 import collections, json, mmap, struct, sys, time, zipfile, zlib
 from pathlib import Path
 
-if len(sys.argv) != 3:
+if len(sys.argv) not in (2, 3):
     sys.exit(__doc__)
-GAME, MO2 = map(Path, sys.argv[1:])
+GAME = Path(sys.argv[1])
+MO2 = Path(sys.argv[2]) if len(sys.argv) > 2 else GAME    # no profile there: only the game's own plugins
 OUT = Path(__file__).resolve().parent / 'GrabPropsSF-meshes.zip'
 DATA = GAME / 'Data'
 HEAD = struct.Struct('<4sIII').unpack_from
